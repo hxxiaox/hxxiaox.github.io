@@ -1,8 +1,8 @@
 ---
-layout: default
+layout: "default"
 title: "ZBrush 快捷键备忘"
 category: "3D & VFX"
-permalink: /notes/3d-vfx/zbrush/
+permalink: "/notes/3d-vfx/zbrush/"
 ---
 
 以下为建模操作速查。快捷键和菜单行为可能因 ZBrush 版本、当前工具/笔刷及光标位置而异；不确定的项目单独放在待确认区。

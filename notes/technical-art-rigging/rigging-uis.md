@@ -1,8 +1,14 @@
 ---
-layout: default
+tags:
+  - Maya
+  - Python
+  - Rigging
+  - UI
+source: "UIs_for_Rigging.pptx"
+layout: "default"
 title: "Maya Rigging UIs — 双语笔记"
-category: "Maya & Scripting"
-permalink: /notes/maya-scripting/rigging-uis/
+category: "Technical Art & Rigging"
+permalink: "/notes/technical-art-rigging/rigging-uis/"
 ---
 
 > [!summary] 核心思路 | Core idea

@@ -1,8 +1,8 @@
 ---
-layout: default
+layout: "default"
 title: "Python 与 Maya 脚本语法"
-category: "Maya & Scripting"
-permalink: /notes/maya-scripting/python-maya-script-syntax/
+category: "Technical Art & Rigging"
+permalink: "/notes/technical-art-rigging/python-maya-script-syntax/"
 ---
 
 这份笔记介绍如何在 Maya 的 Script Editor 中运行 Python，并回顾常用 Python 数据类型。代码块中的 `>>>` 表示交互式命令提示符；实际输入时不要把提示符一起复制进去。

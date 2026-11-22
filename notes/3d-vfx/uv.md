@@ -1,8 +1,8 @@
 ---
-layout: default
+layout: "default"
 title: "UV 与硬边备忘"
 category: "3D & VFX"
-permalink: /notes/3d-vfx/uv/
+permalink: "/notes/3d-vfx/uv/"
 ---
 
 1. all edges can be soft 所有边都可以设为软边。

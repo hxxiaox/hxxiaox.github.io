@@ -1,8 +1,8 @@
 ---
-layout: default
+layout: "default"
 title: "3D & VFX"
-category: "Notes"
-permalink: /notes/3d-vfx/
+category: "3D & VFX"
+permalink: "/notes/3d-vfx/"
 ---
 
 三维建模、拓扑、UV、程序化效果与视觉特效的学习备忘。

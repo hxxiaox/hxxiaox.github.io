@@ -1,8 +1,8 @@
 ---
-layout: default
+layout: "default"
 title: "MEL"
-category: "Maya & Scripting"
-permalink: /notes/maya-scripting/mel/
+category: "Technical Art & Rigging"
+permalink: "/notes/technical-art-rigging/mel/"
 ---
 
 #Maya #MEL 
@@ -15,7 +15,7 @@ MEL（Maya Embedded Language）是 Maya 自带的脚本语言。Maya 的历史�
 
 
 > [!note] 来源与范围 | Source and scope
-> 参考课件：[Class Week 2.pptx](/notes/)。课件示例使用 Python `maya.cmds`，以下记录的是可迁移到 MEL 的脚本设计习惯；Python 代码不能直接粘贴到 MEL 执行。
+> 参考课件：Class Week 2.pptx。课件示例使用 Python `maya.cmds`，以下记录的是可迁移到 MEL 的脚本设计习惯；Python 代码不能直接粘贴到 MEL 执行。
 
 ### 可复用的脚本习惯 | Reusable scripting habits
 

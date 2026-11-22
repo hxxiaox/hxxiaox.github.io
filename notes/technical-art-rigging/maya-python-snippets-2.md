@@ -1,14 +1,18 @@
 ---
-layout: default
+tags:
+  - Maya
+  - Python
+  - Rigging
+layout: "default"
 title: "Maya Python Snippets 2"
-category: "Maya & Scripting"
-permalink: /notes/maya-scripting/maya-python-snippets-2/
+category: "Technical Art & Rigging"
+permalink: "/notes/technical-art-rigging/maya-python-snippets-2/"
 ---
 
 A continuation of the rigging exercises. This note focuses on collecting joints, building names systematically, turning repeated control setup into a function, and using that function across a chain. The examples assume a Maya Python session with `maya.cmds` imported.
 
 > [!info] 课件来源 | Source
-> 本笔记整理自 [Class Week 2.pptx](/notes/)（Week 2，42 slides）。下方各节保留了课件中的练习与代码，并补充了中文概览。 | These notes follow the Week 2 deck; the sections below retain its exercises and code with a Chinese overview.
+> 本笔记整理自 Class Week 2.pptx（Week 2，42 slides）。下方各节保留了课件中的练习与代码，并补充了中文概览。 | These notes follow the Week 2 deck; the sections below retain its exercises and code with a Chinese overview.
 
 ## Week 2 概览 | Overview
 
