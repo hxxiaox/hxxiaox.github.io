@@ -1,11 +1,12 @@
 ---
+tags:
+  - Maya
+  - MEL
 layout: "default"
 title: "MEL"
 category: "Technical Art & Rigging"
 permalink: "/notes/technical-art-rigging/mel/"
 ---
-
-#Maya #MEL 
 
 MEL（Maya Embedded Language）是 Maya 自带的脚本语言。Maya 的历史记录里可能会显示 MEL 命令；这些命令不能直接当作 Python 运行。想从 MEL 按钮或 Shelf 触发命令时，可以把可运行的 MEL 命令添加到 Shelf。
 

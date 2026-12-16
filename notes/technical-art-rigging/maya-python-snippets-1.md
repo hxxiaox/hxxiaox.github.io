@@ -1,4 +1,8 @@
 ---
+tags:
+  - "#Python"
+  - "#Maya"
+  - Rigging
 layout: "default"
 title: "Maya Python Snippets 1"
 category: "Technical Art & Rigging"
@@ -7,7 +11,7 @@ permalink: "/notes/technical-art-rigging/maya-python-snippets-1/"
 
 A first-week reference for using Python inside Maya. The examples move from reading Maya's commands and building a small joint chain to naming, selection, loops, and reusable functions. Run snippets in Maya's Python tab; several examples intentionally demonstrate errors.
 
-#Maya #Python #Rigging
+
 
 
 ## 1.1  Echo: From Clicks to Code (A)  [MEL - read only, do not run in Python tab] 

@@ -1,8 +1,8 @@
 ---
 layout: "default"
 title: "Houdini Foundations H21"
-category: "3D & VFX"
-permalink: "/notes/3d-vfx/houdini-foundations-h21/"
+category: "shader & vfx"
+permalink: "/notes/Shader & vfx/houdini-foundations-h21/"
 ---
 
 > **重点：** 先建项目，再按「建几何 → 节点处理 → 模拟/实例 → Solaris 导入」推进。下面是快捷键和课堂练习的速查版。

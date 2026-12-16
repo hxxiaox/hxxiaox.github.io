@@ -21,8 +21,8 @@ Prepare the low-poly and high-poly meshes separately, then export both for bakin
 
 - Export the low-poly cube and high-poly model as separate files.  
   将低模方块和高模分别导出为独立文件。
-- 
-- Create a 4K project in Substance Painter. Use the OpenGL renderer and default project settings.  
+
+- Create a 4K project in Substance Painter. Use the OpenGL renderer.
   在 Substance Painter 中创建 4K 项目，选择 OpenGL 渲染器并保留默认项目设置。
 - Set the display environment to **Camera** and tone mapping to **ACES** for clearer contrast.  
   将显示环境设为 **Camera**，色调映射设为 **ACES**，以获得更清晰的明暗对比。
@@ -108,7 +108,6 @@ Separate and consistently name low- and high-poly parts to reduce projection err
 
 将高低模按部件拆分并统一命名，可以减少重叠或相邻部件之间的投射错误。
 
-
 - Keep parts separate when they need independent bake control.  
   需要独立控制烘焙的部件应分开处理。
 - Use consistent names so Substance Painter can match corresponding low- and high-poly meshes.  
@@ -124,10 +123,8 @@ Separate and consistently name low- and high-poly parts to reduce projection err
 
 - Use **Bake by Mesh Name** to isolate projection between separate parts.  
   使用 **Bake by Mesh Name** 隔离不同部件之间的投射。
-- Set the maximum cage distance to **1** as a starting point, then adjust based on the result.  
-  可先将 Cage 最大距离设为 **1**，再根据烘焙结果调整。
-- Use **Mesh ID Random** when baking the ID map.  
-  烘焙 ID 贴图时使用 **Mesh ID Random**。
+- AO  - self occlusion - Only same mesh name
+- ID -  color source - mesh id/polygon group color generator random
 - Check for inter-mesh projection (“burning”) and stretched details; these usually indicate a mismatch between the high- and low-poly meshes.  
   检查是否有网格互相“烧入”或细节拉伸；这通常说明高低模不匹配。
 - Accurate alignment between the meshes is key to reducing bake errors.  

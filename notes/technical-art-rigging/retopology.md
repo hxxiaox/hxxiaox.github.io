@@ -1,8 +1,8 @@
 ---
 layout: "default"
-title: "Retopology / 拓扑重建"
-category: "3D & VFX"
-permalink: "/notes/3d-vfx/retopology/"
+title: "Retopology"
+category: "Technical Art & Rigging"
+permalink: "/notes/technical-art-rigging/retopology/"
 ---
 
 记录的流程是先得到可用的简化网格，再按需要重建更规整的拓扑。具体选择取决于目标用途，例如动画变形、雕刻细节或实时模型。

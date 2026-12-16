@@ -1,8 +1,8 @@
 ---
 layout: "default"
 title: "VFX"
-category: "3D & VFX"
-permalink: "/notes/3d-vfx/vfx/"
+category: "shader & vfx"
+permalink: "/notes/Shader & vfx/vfx/"
 ---
 
 收集视觉特效参考资料和 After Effects 效果备忘。链接指向外部参考文章/指南；此处不复制其内容。

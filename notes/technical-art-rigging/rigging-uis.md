@@ -6,7 +6,7 @@ tags:
   - UI
 source: "UIs_for_Rigging.pptx"
 layout: "default"
-title: "Maya Rigging UIs — 双语笔记"
+title: "Maya Rigging UIs"
 category: "Technical Art & Rigging"
 permalink: "/notes/technical-art-rigging/rigging-uis/"
 ---
@@ -15,7 +15,7 @@ permalink: "/notes/technical-art-rigging/rigging-uis/"
 > 先把每个 Rig 步骤写成独立、可复用的函数，再写轻量 callback 去读取窗口控件，最后搭建 UI。UI 只负责收集参数和触发步骤。
 > Write each rigging step as a standalone function, then add small callbacks that read UI controls, and build the window last. The UI collects parameters and triggers steps.
 
-## 1. 推荐结构 | Recommended structure
+## 1. 推荐结构
 
 1. **Rig functions / Rig 函数**：例如 `make_leg_joints(side)`, `make_leg_ik(side, size)`, `make_pole_vector(side)`。函数只处理场景，不直接创建或读取 UI。
 2. **Callbacks / 回调**：使用 `def on_ik(*args): ...`。回调读取当前 UI 值，并调用对应的 rig 函数。

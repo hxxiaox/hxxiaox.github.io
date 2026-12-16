@@ -1,6 +1,9 @@
 ---
+tags:
+  - Maya
+  - Python
 layout: "default"
-title: "Python 与 Maya 脚本语法"
+title: "Python+Maya 脚本语法"
 category: "Technical Art & Rigging"
 permalink: "/notes/technical-art-rigging/python-maya-script-syntax/"
 ---

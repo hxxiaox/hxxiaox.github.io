@@ -12,10 +12,10 @@ from pathlib import Path
 
 # Route Tech Art notes under a category name that covers the whole folder.
 SOURCES = [
-    ("3D & VFX", "3d-vfx", "3D & VFX"),
+    ("Shader & VFX", "Shader & vfx", "shader & vfx"),
     ("Tech Art - Rigging", "technical-art-rigging", "Technical Art & Rigging"),
 ]
-EXCLUDED_NOTES = {"Maya 四足熊基础 Rigging 全流程.md"}
+EXCLUDED_NOTES = {}
 SLUG_OVERRIDES = {
     "python+maya 脚本语法.md": "python-maya-script-syntax",
     "uis for rigging.md": "rigging-uis",
@@ -127,9 +127,9 @@ def main() -> int:
             if source.name in EXCLUDED_NOTES:
                 continue
             relative = source.relative_to(folder)
-            if source.stem.casefold() == "index" and route_folder == "3d-vfx":
-                route = "/notes/3d-vfx/"
-                output = notes_root / "3d-vfx" / "index.md"
+            if source.stem.casefold() == "index" and route_folder == "Shader & VFX":
+                route = "/notes/Shader & VFX/"
+                output = notes_root / "Shader & VFX" / "index.md"
             else:
                 slug = SLUG_OVERRIDES.get(source.name.casefold(), slugify(source.stem))
                 route = f"/notes/{route_folder}/{slug}/"
@@ -179,7 +179,7 @@ def main() -> int:
             r'\s*<li>\s*<p class="link-underline"><a href="/notes/maya-scripting/rigging-uis/">.*?</a></p>\s*</li>',
             "", html, count=1, flags=re.S)
         html = re.sub(
-            r'\s*<li>\s*<p class="link-underline"><a href="/notes/3d-vfx/">.*?</a></p>\s*</li>',
+            r'\s*<li>\s*<p class="link-underline"><a href="/notes/Shader & VFX/">.*?</a></p>\s*</li>',
             "", html, count=1, flags=re.S)
         html = html.replace("/notes/maya-scripting/", "/notes/technical-art-rigging/")
         marker_pattern = re.compile(re.escape(INDEX_MARKER_START) + r".*?" + re.escape(INDEX_MARKER_END), re.S)
