@@ -42,7 +42,7 @@ hip
                 └── R_clavicle
 ```
 
-> [!warning] tip
+> **tip**
 > Save a copy of the scene with the bound skeleton before building the spline IK system.
 
 - The hip control is independent from the mid-spine control: both are children of the root control.
@@ -84,7 +84,7 @@ spine_curve length / rest length ───────────────�
 4. Put the IK chain on its own display layer so it can be shown or hidden separately from the bind skeleton and controls.
 5. Give the IK joints a different color (for example, a darker blue) and reduce their joint radius so they are easy to distinguish from the bind joints.
 
-> [!note] 中文理解
+> **中文理解**
 > 和手臂 IK/FK 一样：bind skeleton 只负责蒙皮，真正被 IK 解算的是复制出来的 IK chain，最后再用 constraint 把 bind joints 拉过去。
 
 ## 2. Create the IK Spline Handle
@@ -101,7 +101,7 @@ spine_curve length / rest length ───────────────�
 4. Select the start joint (`hip_IK`) first, then the end joint (`spine3_IK`) to create the handle.
 5. Rename the handle to `spine_IK` and the curve to `spine_curve`.
 
-> [!important]
+> **Important**
 > **Auto Parent Curve** stays off so the curve is not parented under the start joint. The curve must be free to be deformed by the clusters; parenting it into the joint chain can cause double transforms.
 
 ## 3. Cluster the Curve CVs
@@ -119,7 +119,7 @@ The spline curve is edited through clusters, and the clusters are what the anima
 
 Dragging a cluster now bends the curve, and the IK chain follows the curve.
 
-> [!tip]
+> **Tip**
 > **Relative** mode means the cluster only applies the offset from where it was created, instead of snapping the CVs to the cluster handle's position. For finer, more local control later, cluster only the top/bottom **two** CVs instead of three, or add more clusters and controls.
 
 ## 4. Connect the Controls to the Clusters
@@ -128,7 +128,7 @@ Dragging a cluster now bends the curve, and the IK chain follows the curve.
 2. Select `hip_CTRL`, then Shift-select `hip_cluster`, and apply **Constrain > Parent Constraint**.
 3. Select `thorax_CTRL`, then Shift-select `thorax_cluster`, and apply **Constrain > Parent Constraint**.
 
-> [!note]
+> **Note**
 > In older workflows the cluster was simply parented under the control. In this rig, parenting did not behave correctly, so a **parent constraint** is used instead. The result is the same from the animator's point of view: moving or rotating the hip/thorax control moves its end of the curve.
 
 At this point, rotating the hip and thorax controls bends the IK chain. The bind skeleton does not follow yet.
@@ -184,7 +184,7 @@ spine_IK.roll  = hip_CTRL.rotateY
 spine_IK.twist = thorax_CTRL.rotateY - hip_CTRL.rotateY
 ```
 
-> [!note] 中文理解
+> **中文理解**
 > `roll` 负责从 hip 开始整体扭，`twist` 负责沿着 spine 往 thorax 方向加扭。直接把 thorax 的 rotateY 接到 twist 会把 hip 的旋转重复计算一次，所以要先用 multiplyDivide 做出 `-hip.rotateY`，再用 plusMinusAverage 和 thorax.rotateY 相加，相当于做减法补偿。
 
 ### Node Editor setup
@@ -211,7 +211,7 @@ spine_IK.twist = thorax_CTRL.rotateY - hip_CTRL.rotateY
 7. Maya inserts **unitConversion** nodes on the angle connections automatically. Leave them in place; they convert between degrees and radians and are part of the connection.
 8. Pin the new nodes, rename the Node Editor tab to `Twist`, and add a bookmark named `Twist` so this network is easy to return to.
 
-> [!tip]
+> **Tip**
 > When connections are made, nodes may jump around the Node Editor as unitConversion nodes appear. Re-arrange and re-pin them afterwards. Also disconnect any earlier direct `thorax_CTRL.rotateY → spine_IK.twist` connection before connecting the plusMinusAverage output, since `twist` can only have one input.
 
 ### Test the twist
@@ -259,7 +259,7 @@ At rest the ratio is `1`, so nothing changes. Pulling the thorax up lengthens th
 7. Suggested names: `spine_curveInfo` and `spine_stretch_MD`.
 8. Pin the new nodes and add a bookmark named `Scale`.
 
-> [!warning]
+> **Warning**
 > The number typed into `input2X` is a snapshot of the rest length. If the curve or joint positions are changed later, re-measure `arcLength` at rest and update `input2X`, or the spine will be permanently stretched or compressed at rest. The same applies if the whole rig is scaled — check the ratio still reads `1` in the rest pose.
 
 ### Test the stretch

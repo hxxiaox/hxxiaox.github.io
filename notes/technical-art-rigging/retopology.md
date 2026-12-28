@@ -15,7 +15,7 @@ permalink: "/notes/technical-art-rigging/retopology/"
 
 ## 原始版本
 
-> [!example]- 展开查看修改前的原文
+> **展开查看修改前的原文**
 >
 > 1 Zbrush z-plugin dessimation
 > 2 Maya Quaddraw

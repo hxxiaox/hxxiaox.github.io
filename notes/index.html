@@ -12,49 +12,6 @@
   <div id="navbar"></div>
   <div id="header"></div>
 
-  <main class="margin-all" style="min-height: calc(100vh - 155px)">
-    <h2>Maya &amp; Scripting</h2>
-    <ul style="list-style: none;">
-      <li>
-        <p class="link-underline"><a href="/notes/technical-art-rigging/mel/">MEL</a></p>
-      </li>
-      <li>
-        <p class="link-underline"><a href="/notes/technical-art-rigging/maya-python-snippets-1/">Maya Python Snippets 1</a></p>
-      </li>
-      <li>
-        <p class="link-underline"><a href="/notes/technical-art-rigging/maya-python-snippets-2/">Maya Python Snippets 2</a></p>
-      </li>
-      <li>
-        <p class="link-underline"><a href="/notes/technical-art-rigging/python-maya-script-syntax/">Python 与 Maya 脚本语法</a></p>
-      </li>
-    </ul>
-
-    <h2>3D &amp; VFX</h2>
-    <ul style="list-style: none;">
-      <li>
-        <p class="link-underline"><a href="/notes/Shader%20&amp;%20vfx/houdini-foundations-h21/">Houdini Foundations H21</a></p>
-      </li>
-      <li>
-        <p class="link-underline"><a href="/notes/technical-art-rigging/retopology/">Retopology / 拓扑重建</a></p>
-      </li>
-      <li>
-        <p class="link-underline"><a href="/notes/technical-art-rigging/uv/">UV 与硬边备忘</a></p>
-      </li>
-      <li>
-        <p class="link-underline"><a href="/notes/Shader%20&amp;%20vfx/vfx/">VFX</a></p>
-      </li>
-      <li>
-        <p class="link-underline"><a href="/notes/Shader%20&amp;%20vfx/2d-water-shader/">Water Shader / 水面着色器</a></p>
-      </li>
-      <li>
-        <p class="link-underline"><a href="/notes/technical-art-rigging/zbrush/">ZBrush 快捷键备忘</a></p>
-      </li>
-    </ul>
-  <!-- OBSIDIAN NOTES LINK START -->
-    <p class="link-underline"><a href="/notes/vault-index/">Browse all synced Vault notes</a></p>
-    <!-- OBSIDIAN NOTES LINK END -->
-  </main>
-
   <script>
     fetch("../nav.html")
       .then(response => response.text())
@@ -66,6 +23,48 @@
       .then(html => document.getElementById("header").innerHTML = html)
       .catch(error => console.error("Header load failed:", error));
   </script>
+
+  <main class="notes-index">
+    <h1>Notes</h1><br>
+    <h2>Technical Art &amp; Rigging</h2>
+    <ul>
+      <li><a href="technical-art-rigging/combined-rig-control-builder-notes/">Combined Rig Control Builder — Notes</a></li>
+      <li><a href="technical-art-rigging/maya-arm-ik-fk-automation-notes/">Maya Arm IK-FK Automation — English Notes</a></li>
+      <li><a href="technical-art-rigging/maya-arm-ik-fk-automation-python-notes/">Maya Arm IK-FK Automation</a></li>
+      <li><a href="technical-art-rigging/maya-stretchy-spine-spline-ik-notes/">Maya Stretchy Spine Spline IK — Notes</a></li>
+      <li><a href="technical-art-rigging/advanced-rigging-automation/">Advanced Rigging + Automation</a></li>
+      <li><a href="technical-art-rigging/advanced-rigging-2-automation/">Advanced Rigging 2 + Automation</a></li>
+      <li><a href="technical-art-rigging/rigging-uis/">Maya Rigging UIs</a></li>
+      <li><a href="technical-art-rigging/maya-python-snippets-1/">Maya Python Snippets 1</a></li>
+      <li><a href="technical-art-rigging/maya-python-snippets-2/">Maya Python Snippets 2</a></li>
+      <li><a href="technical-art-rigging/python-maya-script-syntax/">Python+Maya 脚本语法</a></li>
+      <li><a href="technical-art-rigging/mel/">MEL</a></li>
+      <li><a href="technical-art-rigging/baking-texturing/">Baking and Texturing in Substance Painter</a></li>
+      <li><a href="technical-art-rigging/retopology/">Retopology</a></li>
+      <li><a href="technical-art-rigging/uv/">UV 与硬边备忘</a></li>
+      <li><a href="technical-art-rigging/zbrush/">ZBrush 快捷键备忘</a></li>
+      <li><a href="technical-art-rigging/dev-diary-3/">Dev Diary 3</a></li>
+    </ul>
+    <h2>Shader &amp; VFX</h2>
+    <ul>
+      <li><a href="Shader%20&amp;%20vfx/2d-water-shader/">Water Shader / 水面着色器</a></li>
+      <li><a href="Shader%20&amp;%20vfx/houdini-foundations-h21/">Houdini Foundations H21</a></li>
+      <li><a href="Shader%20&amp;%20vfx/vfx/">VFX</a></li>
+    </ul>
+  <!-- OBSIDIAN NOTES LINK START -->
+    <p class="link-underline"><a href="/notes/vault-index/">Browse all synced Vault notes</a></p>
+    <!-- OBSIDIAN NOTES LINK END -->
+  </main>
+  <style>
+    .notes-index { max-width: 860px; margin: 2.5rem auto 0; padding: 0 1.25rem 3rem; font-family: var(--fontp); line-height: 1.75; color: #27251f; }
+    .notes-index h1 { font-family: var(--fontm); font-size: 2rem; margin: 0 0 1rem; }
+    .notes-index h2 { font-family: var(--fontm); font-size: 1.35rem; margin: 2rem 0 .6rem; padding-bottom: .3rem; border-bottom: 2px solid #e7dfc8; }
+    .notes-index ul { margin: .5rem 0; padding-left: 1.4rem; }
+    .notes-index li { margin: .35rem 0; }
+    .notes-index a { color: #557d26; text-decoration: underline; text-underline-offset: 2px; }
+    .notes-index a:hover { color: #d16a8a; }
+  </style>
+
   <footer class="footer">
     <p>© Xiaoxuan Han 2027 All Rights Reserved.</p>
   </footer>

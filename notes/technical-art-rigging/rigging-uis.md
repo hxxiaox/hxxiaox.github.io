@@ -11,7 +11,7 @@ category: "Technical Art & Rigging"
 permalink: "/notes/technical-art-rigging/rigging-uis/"
 ---
 
-> [!summary] 核心思路 | Core idea
+> **核心思路 | Core idea**
 > 先把每个 Rig 步骤写成独立、可复用的函数，再写轻量 callback 去读取窗口控件，最后搭建 UI。UI 只负责收集参数和触发步骤。
 > Write each rigging step as a standalone function, then add small callbacks that read UI controls, and build the window last. The UI collects parameters and triggers steps.
 

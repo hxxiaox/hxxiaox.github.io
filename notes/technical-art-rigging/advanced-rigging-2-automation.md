@@ -1,6 +1,6 @@
 ---
 layout: "default"
-title: "prefix = \"L_IK_\""
+title: "Advanced Rigging 2 + Automation"
 category: "Technical Art & Rigging"
 permalink: "/notes/technical-art-rigging/advanced-rigging-2-automation/"
 ---
@@ -19,7 +19,7 @@ Start with a fresh (unrigged) Gecko model, model of your choice, or continue wit
 - Create a reverse foot setup that is useful for animators.
 - See videos below.
 
-> [!note] notes
+> **notes**
 > ### 1. foot IK handles
 > - Create a **Rotate-Plane IK Handle** from the upper leg to the ankle. `leg_IK`.
 > - Create a **Single-Chain IK Handle** from the ankle to the ball joint, and another from the ball joint to the toe.  `ball_IK` and `toe_IK`.
@@ -58,7 +58,7 @@ Delete the Set driven key connections from the previous assignment and build a n
 - Use Utility Nodes in the Node editor to create the IK FK switch.
 - See videos below.
 
-> [!note] notes
+> **notes**
 > - Add a float attribute (`ik2fk`, range `0–10`) to the switch control.
 > - **Remap Value** node to convert `0–10` to `0–1`
 > - connect output to the FK constraint weights
@@ -73,7 +73,7 @@ Start with a fresh (unrigged) Gecko model, model of your choice, or continue wit
 - The video shows a leg, but feel free to use a joint chain of your choice.
 - See videos below.
 
-> [!note] notes
+> **notes**
 > - Create IK thigh locators & ankle/foot control
 > - Connect to a **Distance Between** node
 > - Record original length (sum of segment lengths)
@@ -95,7 +95,7 @@ Start with a fresh (unrigged) Gecko model, model of your choice, or continue wit
 ```python
 import maya.cmds as cmds
 
-
+# prefix = "L_IK_"
 prefix = "R_IK_"
 
 leg = prefix + "leg"

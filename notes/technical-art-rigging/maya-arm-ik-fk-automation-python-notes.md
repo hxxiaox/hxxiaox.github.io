@@ -16,7 +16,7 @@ permalink: "/notes/technical-art-rigging/maya-arm-ik-fk-automation-python-notes/
 
 ## 场景要求与脚本说明
 
-> [!warning] 提示
+> **提示**
 > 运行脚本前，强烈建议先保存一份包含 bind skeleton 的场景副本。
 
 默认要求以下 bind joint hierarchy：

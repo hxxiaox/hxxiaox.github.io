@@ -67,8 +67,18 @@ def title_from(source: Path, body: str, properties: str) -> str:
         title = match.group(1).strip().strip("'\"")
         if title:
             return title
-    match = re.search(r"(?m)^#\s+(.+?)\s*$", body)
-    return match.group(1).strip() if match else source.stem
+    # Only an H1 near the top counts as the title; a "#" deeper in the note
+    # is usually a code comment (e.g. prefix = "L_IK_").
+    in_fence = False
+    for line in body.splitlines()[:20]:
+        if line.lstrip().startswith("```"):
+            in_fence = not in_fence
+        if in_fence:
+            continue
+        match = re.match(r"#\s+(.+?)\s*$", line)
+        if match:
+            return match.group(1).strip()
+    return source.stem
 
 
 def set_yaml_scalar(properties: str, key: str, value: str) -> str:
@@ -91,6 +101,15 @@ def remove_title_heading(body: str, title: str) -> str:
     if match and match.group(1).strip() == title.strip():
         body = body[:match.start()] + body[match.end():]
     return body.lstrip("\r\n")
+
+
+def convert_callouts(body: str) -> str:
+    """Obsidian callouts (> [!warning] Tip) become a labelled blockquote."""
+    def repl(match: re.Match[str]) -> str:
+        kind = match.group(1).strip().capitalize()
+        label = (match.group(2) or "").strip()
+        return f"> **{label or kind}**"
+    return re.sub(r"(?m)^>\s*\[!([A-Za-z]+)\][+-]?[ \t]*(.*)$", repl, body)
 
 
 def heading_slug(text: str) -> str:
@@ -225,7 +244,7 @@ def render_page(
     original = source.read_text(encoding="utf-8")
     properties, body = split_frontmatter(original)
     title = title_from(source, body, properties)
-    body = remove_title_heading(body, title)
+    body = convert_callouts(remove_title_heading(body, title))
 
     def embed(match: re.Match[str]) -> str:
         target = match.group(1).strip()

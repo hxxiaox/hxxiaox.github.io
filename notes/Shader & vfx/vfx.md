@@ -34,7 +34,7 @@ permalink: "/notes/Shader & vfx/vfx/"
 
 ## 原始版本（对照）
 
-> [!example]- 展开查看修改前的原文
+> **展开查看修改前的原文**
 >
 > https://nexus.leagueoflegends.com/wp-content/uploads/2017/10/VFX_Styleguide_final_public_hidpjqwx7lqyx0pjj3ss.pdf
 > 

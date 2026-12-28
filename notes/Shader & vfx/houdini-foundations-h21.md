@@ -75,7 +75,7 @@ permalink: "/notes/Shader & vfx/houdini-foundations-h21/"
 
 ## 原始版本（对照）
 
-> [!example]- 展开查看修改前的原文
+> **展开查看修改前的原文**
 >
 > ## 1 Modelling
 > ### Start

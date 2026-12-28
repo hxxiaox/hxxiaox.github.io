@@ -3,30 +3,67 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title }} · {{ site.title }}</title>
+  <title>{{ page.title }} · Xiaoxuan's Website</title>
   <link rel="stylesheet" href="/style.css">
   <style>
-    .note-page { max-width: 860px; margin: 3rem auto; padding: 0 1.25rem 4rem; color: #27251f; line-height: 1.7; }
-    .note-page a { color: #557d26; }
-    .note-page pre { overflow-x: auto; padding: 1rem; background: #f3f0e8; border-radius: 8px; }
-    .note-page code { overflow-wrap: anywhere; }
-    .note-page table { border-collapse: collapse; display: block; max-width: 100%; overflow-x: auto; }
-    .note-page th, .note-page td { border: 1px solid #bbb; padding: .4rem .65rem; }
-    .note-top { display:flex; justify-content:space-between; gap:1rem; align-items:center; border-bottom:1px solid #aaa; padding-bottom:1rem; }
-    .note-top a { text-decoration:none; }
-    .note-category { text-transform:uppercase; letter-spacing:.08em; font-size:.8rem; color:#65704d; }
-    @media (max-width: 600px) { .note-page { margin-top: 1.5rem; } }
+    .note-page {
+      max-width: 860px; margin: 2.5rem auto 0; padding: 0 1.25rem 3rem;
+      font-family: var(--fontp); color: #27251f; line-height: 1.75; font-size: 1.02rem;
+    }
+    .note-page h1 { font-family: var(--fontm); font-size: 2rem; line-height: 1.25; margin: .3rem 0 1.2rem; }
+    .note-page h2 { font-family: var(--fontm); font-size: 1.45rem; margin: 2.2rem 0 .7rem; padding-bottom: .3rem; border-bottom: 2px solid #e7dfc8; }
+    .note-page h3 { font-family: var(--fontm); font-size: 1.15rem; margin: 1.6rem 0 .5rem; }
+    .note-page h4 { font-size: 1rem; margin: 1.3rem 0 .4rem; }
+    .note-page p { margin: .7rem 0; }
+    .note-page ul, .note-page ol { margin: .6rem 0; padding-left: 1.5rem; }
+    .note-page li { margin: .3rem 0; }
+    .note-page a { color: #557d26; text-decoration: underline; text-underline-offset: 2px; }
+    .note-page a:hover { color: #d16a8a; }
+    .note-page img, .note-page video { max-width: 100%; height: auto; border-radius: 6px; }
+    .note-page code {
+      font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .88em;
+      background: #f1ead6; padding: .1em .35em; border-radius: 4px; overflow-wrap: anywhere;
+    }
+    .note-page pre {
+      overflow-x: auto; padding: 1rem 1.1rem; background: #f6f2e4;
+      border: 1px solid #e7dfc8; border-radius: 8px; line-height: 1.55;
+    }
+    .note-page pre code { background: none; padding: 0; font-size: .9rem; }
+    .note-page blockquote {
+      margin: 1.1rem 0; padding: .7rem 1.1rem; background: #fbf6e3;
+      border-left: 4px solid yellowgreen; border-radius: 0 8px 8px 0;
+    }
+    .note-page blockquote p { margin: .35rem 0; }
+    .note-page table {
+      border-collapse: collapse; display: block; max-width: 100%;
+      overflow-x: auto; margin: 1rem 0; font-size: .95rem;
+    }
+    .note-page th, .note-page td { border: 1px solid #d8d0b8; padding: .45rem .7rem; text-align: left; vertical-align: top; }
+    .note-page th { background: #f1ead6; font-family: var(--fontm); }
+    .note-page hr { border: none; border-top: 2px solid #e7dfc8; margin: 2rem 0; }
+    .note-category { text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; color: #65704d; margin: 0; }
+    .note-back { display: inline-block; margin-top: 2.5rem; }
+    @media (max-width: 600px) { .note-page { margin-top: 1.2rem; } .note-page h1 { font-size: 1.6rem; } }
   </style>
 </head>
 <body>
+  <div class="header">
+    <h1 class="title"><a href="/index.html">Xiaoxuan's Website :)</a></h1>
+    <div class="title-right">
+      <a href="/projects.html" class="header-btn"><h3>Projects</h3></a>
+      <a href="/about.html" class="header-btn"><h3>About</h3></a>
+      <a href="/notes/" class="header-btn"><h3>Notes</h3></a>
+      <a href="/about.html"><img class="profile" src="/img/icon/me.png" alt="A Picture"></a>
+    </div>
+  </div>
   <main class="note-page">
-    <nav class="note-top" aria-label="Notes navigation">
-      <a href="/">Xiaoxuan's Website</a>
-      <a href="/notes/">All notes</a>
-    </nav>
     {% if page.category %}<p class="note-category">{{ page.category }}</p>{% endif %}
     <h1>{{ page.title }}</h1>
     <article>{{ content }}</article>
+    <a class="note-back" href="/notes/">← All notes</a>
   </main>
+  <footer class="footer">
+    <p>© Xiaoxuan Han 2027 All Rights Reserved.</p>
+  </footer>
 </body>
 </html>

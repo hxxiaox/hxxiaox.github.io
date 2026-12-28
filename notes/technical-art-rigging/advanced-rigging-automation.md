@@ -36,7 +36,7 @@ Use the joint system from Part 1.
 - Add an IK-FK attribute and use it to control the weighting of the Main Arm Chain constraints from IK to FK.
 - For each step in this process, **Clear the History for each step and add it to a .doc for future use in a script.**
 
-> [!note] My Notes — Part 2
+> **My Notes — Part 2**
 >
 > **1. Setup joint chains**
 > - Duplicate arm
@@ -80,7 +80,7 @@ Use the joint system from Part 1.
 > - Rename the IK handle and organize joint chains and controls into groups
 > - Lock and hide unused control channels: FK controls are rotation-only; the IK handle control uses translation and rotation; the Pole Vector control uses translation only
 
-> [!tip] Additional 
+> **Additional**
 > - IK & FK copied chain 不用带 Twist Joints
 > - Constraint可以加 Maintain Offset
 
@@ -95,7 +95,7 @@ Clear the History for each step and add it to a .doc for future use in a script.
 - The script should assume that the finished scene from Part 1 available and loaded in Maya.
 - It will automate the steps from Part 2.
 
-> [!warning] My notes
+> **My notes**
 > - Open the completed Part 1 scene in Maya and save a copy. 
 > - By default, bind skeleton requires the following joints:
 > 
@@ -112,7 +112,7 @@ R_collar
         └── R_wrist
 ```
 
-> [!note] notes
+> **notes**
 > 
 >- The duplicated IK/FK chains do not include arm/elbow twist joints. 
 > - The script reads the source joint names from `SOURCE_NAMES`. Modify this dictionary if the naming differs.

@@ -27,7 +27,7 @@ permalink: "/notes/technical-art-rigging/zbrush/"
 
 ## 原始版本（对照）
 
-> [!example]- 展开查看修改前的原文
+> **展开查看修改前的原文**
 >
 > 2.5D-3D -T
 > wireframe - shift f

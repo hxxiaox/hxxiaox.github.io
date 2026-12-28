@@ -14,7 +14,6 @@ With Shader
 <img src="/notes/assets/shader-and-vfx/img-6287.jpg" alt="IMG_6287" style="max-width:100%;height:auto">
 With Shader and Tilemap
 <img src="/notes/assets/shader-and-vfx/petey-and-police.png" alt="Petey &amp; Police" style="max-width:100%;height:auto">
-Dev
 ## 水波纹理
 
 - 将 **Voronoi Noise** 与 **Gradient Noise** 叠加，做有层次的水波纹理。
@@ -32,7 +31,7 @@ https://www.cyanilux.com/tutorials/2d-water-shader-breakdown/
 - 复制一份水的shadergraph 加入 swirl
 ## 原始版本
 
-> [!example]- 展开查看修改前的原文
+> **展开查看修改前的原文**
 >
 > Voronoi noise与gradient noise 叠加 做 水波纹理
 > 

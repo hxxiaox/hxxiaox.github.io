@@ -31,7 +31,7 @@ R_clavicle
 ```
 ## Scene Requirements and Script Notes
 
-> [!warning] tip
+> **tip**
 Saving a copy of scene with binded skeleton before running this script is highly recommended. 
 
 - The bind skeleton and skin weights must be prepared before running the script

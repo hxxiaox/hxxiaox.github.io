@@ -25,7 +25,7 @@ Related: [Maya Arm IK-FK Automation - Notes](/notes/technical-art-rigging/maya-a
 <video class="video-player" controls preload="metadata" src="/notes/assets/technical-art-rigging/combined-rig-control-builder-walkthrough.mp4"></video>
 *Walkthrough recording of the Combined Rig Control Builder running in Maya.*
 
-> [!warning] Tip
+> **Tip**
 > Saving a copy of the clean scene with the bind skeleton before running these scripts is highly recommended.
 
 ## At A Glance
