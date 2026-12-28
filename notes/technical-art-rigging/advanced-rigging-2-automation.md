@@ -33,13 +33,11 @@ Start with a fresh (unrigged) Gecko model, model of your choice, or continue wit
 > ### 3.  hierarchy
 > ```text
 > foot_CTRL
-> └── heel_loc
->     └── toe_loc
->         └── ball_loc
->             ├── leg_IK
->             ├── ball_IK
->             └── toe_IK
+> └── toe_loc (at toe joint; parents both pivots below)
+>     ├── heel_loc (at the ankle/heel joint, rotatePivot at ball_loc) ── leg_IK
+>     └── ball_loc (at ball joint) ── ball_IK, toe_IK
 > ```
+> Each pivot locator sits in an oriented group aligned to the foot (zeroed rotation), so its pitch/yaw axes follow the foot direction.
 >
 > ### 4. animator-facing attributes
 > Add float `attributes` to `foot_CTRL` and connect them to the matching locator rotations using `Connection Editor`:
@@ -47,7 +45,7 @@ Start with a fresh (unrigged) Gecko model, model of your choice, or continue wit
 > | Attribute | Driven pivot | Rotation | Purpose |
 > |---|---|---|---|
 > | `heelPeel` | `heel_loc` | X | Lift the heel while the toe/ball remains planted |
-> | `toeTap` | `ball_loc` | X | Pivot the foot at the ball to tap or raise the toe |
+> | `toeTap` | `ball_loc` | X | Rotate the ball + toe IK handles at the ball to tap or raise the toe (ankle stays) |
 > | `toeTwist` | `toe_loc` | Y | Twist around the toe pivot |
 > | `toeTip` | `toe_loc` | X | Tip/pivot the foot onto the toe |
 >

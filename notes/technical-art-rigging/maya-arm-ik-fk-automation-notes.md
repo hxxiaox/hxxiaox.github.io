@@ -37,7 +37,7 @@ Saving a copy of scene with binded skeleton before running this script is highly
 - The bind skeleton and skin weights must be prepared before running the script
 - The script duplicates only the `arm`, `elbow`, and `wrist` joints into the IK and FK chains; twist joints are not duplicated
 - Joint name suffixes are set in the UI and stored in `SOURCE_NAMES`. Enter the suffix only; the script adds the selected side prefix (`L_` or `R_`). Suffixes may contain underscores。
-- The script creates a new clavicle controller for each selected side and constrains it to the bind clavicle joint. Its name combines the side prefix with the clavicle suffix entered in the UI, such as `L_clavicle_CTRL`
+- The shoulder controller (`L_shoulder_CTRL` / `R_shoulder_CTRL`) is reused if it already exists in the scene; otherwise the script creates it and constrains it to the bind shoulder joint. Control names are fixed by convention and are not configurable in the UI
 - Control circle radius values must be greater than zero
 - When creating `Both`, the script adds a `fk2ik` attribute (value `0`-`1`) to the clavicle controller as FK/IK switch
 - Optional stretchy IK can be enabled in the IK controls step

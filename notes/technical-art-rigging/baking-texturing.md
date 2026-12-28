@@ -193,7 +193,3 @@ Gradients add subtle directional variation, guide the eye, and keep surfaces fro
   在基础色、粗糙度和金属度通道加入渐变，可以增加视觉层次。
 - Mask-based decals are easy to control and can add a distinct graphic touch.  
   使用蒙版绘制贴花便于控制，也能为模型增添鲜明的图形细节。
-
-This workflow combines careful baking setup, clean UV organization, and layered material work to create a readable, polished game asset.
-
-这套流程将严谨的烘焙设置、清晰的 UV 组织和分层材质制作结合起来，帮助完成视觉清楚、细节完整的游戏资产。

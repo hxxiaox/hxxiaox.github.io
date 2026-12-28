@@ -24,7 +24,7 @@ Start with a fresh (unrigged) Gecko model, or model of your choice.
 - Setup the Multiply Divide Nodes for the twist joints.
 - Bind the skin and adjust the weights.
 
-!Screenshot 2026-11-30 at 2.13.05 PM.png
+<img src="/notes/assets/technical-art-rigging/screenshot-2026-11-30-at-2-13-05-pm.png" alt="Screenshot 2026-11-30 at 2.13.05 PM" style="max-width:100%;height:auto">
 ### Part 2 — Set up an IK-FK Control Rig
 
 Use the joint system from Part 1.

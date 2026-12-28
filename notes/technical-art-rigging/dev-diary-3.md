@@ -33,12 +33,12 @@ Taking responsibility for both rigging and animation gave me direct control over
 
 ✓ `Read & Write` in model import settings for voxon populi shader to work
 
-!300  !280
+<img src="/notes/assets/technical-art-rigging/screenshot-2026-12-11-at-12-00-42-pm.png" alt="Screenshot 2026-12-11 at 12.00.42 PM" width="300" style="max-width:100%;height:auto">  <img src="/notes/assets/technical-art-rigging/screenshot-2026-12-11-at-12-03-29-pm.png" alt="Screenshot 2026-12-11 at 12.03.29 PM" width="280" style="max-width:100%;height:auto">
 
 | Mowgli                                                                                                                                                                                        | Baloo                                                                                         |
 | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------- |
 | - Idling <br>- Walking (`isWalking`✓)<br>- Jump (`jump`Trigger)<br>- *Crouching* (`isCrouching`✓)<br>- *Crouch-Walking* (`isWalking`✓`isCrouching`✓)<br>- *Crouch to Stand* (`isCrouching`✗ ) | - Idling <br>- Walking (`isWalking`✓)<br>- Jump (`jump`Trigger)<br>- *Pushing* (`isPushing`✓) |
-!280  !350  
+<img src="/notes/assets/technical-art-rigging/screenshot-2026-11-16-at-10-39-24-am.png" alt="Screenshot 2026-11-16 at 10.39.24 AM" width="280" style="max-width:100%;height:auto">  <img src="/notes/assets/technical-art-rigging/screenshot-2026-12-10-at-6-46-38-pm.png" alt="Screenshot 2026-12-10 at 6.46.38 PM" width="350" style="max-width:100%;height:auto">  
 
   - `isWalking` — **Bool**
   - `isCrouching` — **Bool**

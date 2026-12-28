@@ -55,7 +55,7 @@ R_clavicle
 
 脚本用 helper functions 处理命名、场景检查、控制器对齐和 Maya 节点创建。UI 将建 rig 流程分为四步：复制 joint chains、创建 FK controls、创建 IK controls，以及建立 IK/FK switch。
 
-Stretchy IK 可在 IK controls 步骤中启用。在 Both 模式下，同一个 `fk2ik` 值也会控制 bind joints 的 stretch。完整源码单独保存在 Maya Advance Arm IK-FK auto rig controls.py。
+Stretchy IK 可在 IK controls 步骤中启用。在 Both 模式下，同一个 `fk2ik` 值也会控制 bind joints 的 stretch。完整源码单独保存在 [Maya Advance Arm IK-FK auto rig controls.py](/notes/assets/technical-art-rigging/maya-advance-arm-ik-fk-auto-rig-controls.py)。
 ## Build Modes
 
 - `Both (IK/FK)`：创建 IK/FK chains、两套 controls、bind constraints 和 `fk2ik` switch
