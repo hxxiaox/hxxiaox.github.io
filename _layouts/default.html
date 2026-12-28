@@ -8,8 +8,10 @@
   <style>
     .note-page {
       max-width: 860px; margin: 2.5rem auto 0; padding: 0 1.25rem 3rem;
-      font-family: var(--fontp); color: #27251f; line-height: 1.75; font-size: 1.02rem;
+      font-family: var(--fontp); color: #27251f; line-height: 1.6; font-size: 1.02rem;
     }
+    /* style.css makes p/h1-h4 inline site-wide; notes need normal blocks */
+    .note-page p, .note-page h1, .note-page h2, .note-page h3, .note-page h4 { display: block; }
     .note-page h1 { font-family: var(--fontm); font-size: 2rem; line-height: 1.25; margin: .3rem 0 1.2rem; }
     .note-page h2 { font-family: var(--fontm); font-size: 1.45rem; margin: 2.2rem 0 .7rem; padding-bottom: .3rem; border-bottom: 2px solid #e7dfc8; }
     .note-page h3 { font-family: var(--fontm); font-size: 1.15rem; margin: 1.6rem 0 .5rem; }
