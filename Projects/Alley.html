@@ -36,7 +36,7 @@
       <script>
         const container = document.getElementById("project-info");
 
-        fetch("/complete-projects.json")
+        fetch("/projects.json")
           .then(res => res.json())
           .then(data => {
             let project = null;
@@ -152,6 +152,7 @@
 
   </div>
   <script src="../3.js"></script>
+<script src="../js/video-format.js"></script>
 </body>
 
 </html>

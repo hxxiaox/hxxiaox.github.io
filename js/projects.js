@@ -42,7 +42,7 @@ function renderProjects(options) {
             video.autoplay = video.loop = video.muted = video.playsInline = true;
             video.style.cssText = "width:100%;height:100%;object-fit:cover";
             const source = document.createElement("source");
-            source.src = p.hover;
+            source.src = window.pickVideoSrc ? window.pickVideoSrc(p.hover) : p.hover;
             video.appendChild(source);
             hoverNode.appendChild(video);
           } else if (p.hover) {

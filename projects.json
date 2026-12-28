@@ -73,7 +73,7 @@
       "tools": "Unity",
       "role": "Solo Project",
       "cover": "img/game/unity/sheepcity.png",
-      "hover": "/SheepCity/sheepcity.mov",
+      "hover": "/SheepCity/sheepcity.mp4",
       "hoverType": "video",
       "link": "Projects/Sheepcity.html"
     }
@@ -85,7 +85,7 @@
       "tools": "P5.js",
       "role": "Solo Project",
       "cover": "img/garden/Firework.png",
-      "hover": "img/garden/flowers-drawing.mov",
+      "hover": "img/garden/flowers-drawing.mp4",
       "hoverType": "video",
       "link": "Projects/garden.html",
       "description": "An interactive digital garden where users can plant flowers or create fireworksby clicking . Created using P5.js, creating a visual experience that celebrates creativity and nature.",
@@ -108,7 +108,7 @@
       "tools": "P5.js | Posenet",
       "role": "Solo Project",
       "cover": "img/noface/mirror5.png",
-      "hover": "vid/mirror1.mov",
+      "hover": "vid/mirror1.mp4",
       "hoverType": "video",
       "link": "Projects/Mirror.html",
       "description": "An interactive digital art project allowing audiences to view their reflections creatively. Created using P5.js and PoseNet, this project explores identity and self-perception.",

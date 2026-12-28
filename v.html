@@ -41,7 +41,7 @@
 
       <div class="video-grid">
         <div class="category_btn selected">
-          <a href="#" data-video="vid/Light Ocean 720p.webm">
+          <a href="#" data-video="vid/Light Ocean 720p.mp4">
             <p class="block-display">Light Ocean</p>
           </a>
         </div>
@@ -68,7 +68,7 @@
       </div>
       <video class="video-player" controls>
 
-        <source src="vid/Light Ocean 720p.webm" type="video/mp4">
+        <source src="vid/Light Ocean 720p.mp4" type="video/mp4">
         Your browser does not support the video tag.
       </video>
     </section>
@@ -79,7 +79,7 @@
             // 你想要显示的分类名称（随意改）
             const targetCategories = ["3D Animations"];
 
-            fetch("complete-projects.json")
+            fetch("projects.json")
                 .then(res => res.json())
                 .then(data => {
 
@@ -158,7 +158,7 @@
                                     video.style.objectFit = "cover";
 
                                     const source = document.createElement("source");
-                                    source.src = p.hover;
+                                    source.src = window.pickVideoSrc ? window.pickVideoSrc(p.hover) : p.hover;
                                     video.appendChild(source);
 
                                     wrapper.appendChild(video);
@@ -231,19 +231,19 @@
       <h3>Videos</h3>
       <div class="video-grid">
         <div class="category_btn">
-          <a href="#" data-video="vid/Modern Witches Tutorial.mov" alt="https://youtu.be/6i4ACh4Wh2M">
+          <a href="#" data-video="vid/Modern Witches Tutorial.mp4" alt="https://youtu.be/6i4ACh4Wh2M">
             <p class="block-display">Modern Witch Tutorial</p>
           </a>
         </div>
 
         <div class="category_btn">
-          <a href="#" data-video="vid/Breakfast Stop Motion.mov" alt="https://vimeo.com/807080487">
+          <a href="#" data-video="vid/Breakfast Stop Motion.mp4" alt="https://vimeo.com/807080487">
             <p class="block-display">Breakfast(Stop Motion)</p>
           </a>
         </div>
 
         <div class="category_btn selected">
-          <a href="#" data-video="vid/16mm.mov"
+          <a href="#" data-video="vid/16mm.mp4"
             alt="https://drive.google.com/file/d/1_LJa5Cv5OHnab7shY0PlcsUzk2BD4TR6/view?usp=sharing">
             <p class="block-display">Who
               Killed My Wife?(silent)</p>
@@ -261,7 +261,7 @@
       </div> -->
       </div>
       <video class="video-player" controls>
-        <source src="vid/16mm.mov" type="video/mp4">
+        <source src="vid/16mm.mp4" type="video/mp4">
         Your browser does not support the video tag.
       </video>
     </section>
@@ -273,7 +273,7 @@
       videoList.forEach((videoItem) => {
         videoItem.addEventListener("click", function (e) {
           e.preventDefault();
-          const videoSource = this.querySelector("a").getAttribute("data-video");
+          const videoSource = window.pickVideoSrc(this.querySelector("a").getAttribute("data-video"));
           const sanitizedSource = videoSource.replace(/ /g, "%20");
 
           // 找到与当前点击项同容器内的视频播放器
@@ -295,6 +295,7 @@
       });
     });</script>
 </div>
+<script src="js/video-format.js"></script>
 </body>
 
 </html>
