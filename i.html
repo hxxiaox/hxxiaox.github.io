@@ -3,8 +3,26 @@
 
 <head>
   <meta charset="UTF-8" />
-  <title>Tomato</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visual Archive · Xiaoxuan's Website</title>
+  <meta name="description" content="Visual archive by Xiaoxuan Han: 3D work, lamps, glass, card games and illustrations.">
   <link href="style.css" rel="stylesheet" type="text/css" />
+  <style>
+    .archive { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem 3rem; }
+    .archive h2.page-title { display: block; text-align: center; margin: 1.5rem 0 0.5rem; }
+    .archive section { margin-top: 2.5rem; }
+    .archive h3 { display: block; font-family: var(--fontm); margin: 0 0 0.75rem; }
+    .archive .grid { display: grid; gap: 0.75rem; }
+    .archive .grid.two { grid-template-columns: repeat(2, 1fr); }
+    .archive .grid.four { grid-template-columns: repeat(4, 1fr); }
+    .archive .grid.full { grid-template-columns: 1fr; }
+    .archive img, .archive video { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .archive .grid.four img { aspect-ratio: 1 / 1; object-fit: cover; }
+    @media (max-width: 700px) {
+      .archive .grid.four { grid-template-columns: repeat(2, 1fr); }
+      .archive .grid.two { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
 
 <body style="background-color: rgb(222, 197, 194)">
@@ -16,212 +34,148 @@
       cursor.style.top = e.clientY + "px";
     });
   </script>
+
   <div id="navbar"></div>
   <script>
-    // 动态加载公共导航栏
-    fetch("../nav.html")
+    fetch("nav.html")
       .then((res) => res.text())
       .then((html) => (document.getElementById("navbar").innerHTML = html))
       .catch((err) => console.error("Navigation load failed:", err));
   </script>
 
-  <!-- Header -->
   <div id="header"></div>
   <script>
-    // 动态加载公共导航栏
-    fetch("../header.html")
+    fetch("header.html")
       .then((res) => res.text())
       .then((html) => (document.getElementById("header").innerHTML = html))
       .catch((err) => console.error("Header load failed:", err));
   </script>
 
-  <!-- ^head -->
-  <div class="margin-l">
-    <!-- c row two:button c2:content -->
+  <main class="archive">
+    <h2 class="page-title">Visual Archive</h2>
 
-
-    <p>Witch's House</p>
-    <section class="row two">
-      <img src="img/3d/Witch House.jpg" />
-
-      <img src="img/3d/witchhousea.png" />
+    <section>
+      <h3>Witch's House</h3>
+      <div class="grid two">
+        <img src="img/3d/Witch House.jpg" alt="Witch's House 3D render" loading="lazy" />
+        <img src="img/3d/witchhousea.png" alt="Witch's House model" loading="lazy" />
+      </div>
     </section>
 
-    <p>Whale Lamp</p>
-    <div class="row two">
-
-
-      <video class="video-player" autoplay loop muted>
-        <source src="/img/light/light1.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
-
-
-      <video class="video-player" autoplay loop muted>
-        <source src="/img/light/light2.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
-    </div>
-    <section class="row four">
-      <img src="/img/light/light6.jpeg" />
-      <img src="/img/light/light7.jpeg" />
-      <img src="/img/light/light10.jpeg" />
-      <img src="img/light/light12.jpeg" />
-      <img src="img/light/light8.jpeg" />
-      <img src="img/light/light9.jpeg" />
+    <section>
+      <h3>Whale Lamp</h3>
+      <div class="grid two">
+        <video class="video-player" autoplay loop muted playsinline preload="metadata">
+          <source src="img/light/light1.mp4" type="video/mp4" />
+        </video>
+        <video class="video-player" autoplay loop muted playsinline preload="metadata">
+          <source src="img/light/light2.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="grid four" style="margin-top: 0.75rem;">
+        <img src="img/light/light6.jpeg" alt="Whale lamp photo" loading="lazy" />
+        <img src="img/light/light7.jpeg" alt="Whale lamp photo" loading="lazy" />
+        <img src="img/light/light10.jpeg" alt="Whale lamp photo" loading="lazy" />
+        <img src="img/light/light12.jpeg" alt="Whale lamp photo" loading="lazy" />
+        <img src="img/light/light8.jpeg" alt="Whale lamp photo" loading="lazy" />
+        <img src="img/light/light9.jpeg" alt="Whale lamp photo" loading="lazy" />
+      </div>
     </section>
 
-
-    <!-- <div class="row two">
-      <p >Floral Lamp</p>
-      <img src="img/light/floralamp1.jpeg" />
-      <img src="img/light/floralamp3.jpeg" />
-      <img src="img/light/floralamp5.jpeg" />
-      <img src="img/light/floralamp2.jpeg" />
-      <img src="img/light/floralamp4.jpeg" />
-      <img src="img/light/floralamp6.jpeg" style="margin: auto;" />
-      <img src="img/light/floralamp8.jpeg" style="margin: auto;" />
-    </div> -->
-
-    <p>
-      <a target="_blank">Card Game</a>
-    </p>
-    <div class="row two">
-      <img src="img/game/cardgame/2.png" />
-
-      <img src="img/game/cardgame/3.png" />
-
-    </div>
-    <div class="row four">
-      <!-- <img src="img/game/cardgame/card3.JPG" style="margin: auto;" /> -->
-      <img src="img/game/cardgame/IMG_3890.JPG" />
-      <img src="img/game/cardgame/IMG_6230.JPG" />
-      <img src="img/game/cardgame/card4.JPG" />
-      <img src="img/game/cardgame/card1.JPG" />
-      <img src="img/game/cardgame/card2.JPG" />
-      <div>
-        <img src="img/game/cardgame/IMG_6433.JPG" />
-        <img src="img/game/cardgame/IMG_6434.JPG" />
+    <section>
+      <h3>Card Game</h3>
+      <div class="grid two">
+        <img src="img/game/cardgame/2.png" alt="Card game artwork" loading="lazy" />
+        <img src="img/game/cardgame/3.png" alt="Card game artwork" loading="lazy" />
       </div>
-      <img src="img/game/cardgame/dice3.JPG" />
-      <div>
-        <img src="img/game/cardgame/dice1.JPG" />
-        <img src="img/game/cardgame/dice2.JPG" />
+      <div class="grid four" style="margin-top: 0.75rem;">
+        <img src="img/game/cardgame/IMG_3890.JPG" alt="Card game photo" loading="lazy" />
+        <img src="img/game/cardgame/IMG_6230.JPG" alt="Card game photo" loading="lazy" />
+        <img src="img/game/cardgame/card4.JPG" alt="Game card" loading="lazy" />
+        <img src="img/game/cardgame/card1.JPG" alt="Game card" loading="lazy" />
+        <img src="img/game/cardgame/card2.JPG" alt="Game card" loading="lazy" />
+        <img src="img/game/cardgame/IMG_6433.JPG" alt="Card game photo" loading="lazy" />
+        <img src="img/game/cardgame/IMG_6434.JPG" alt="Card game photo" loading="lazy" />
+        <img src="img/game/cardgame/dice3.JPG" alt="Game dice" loading="lazy" />
+        <img src="img/game/cardgame/dice1.JPG" alt="Game dice" loading="lazy" />
+        <img src="img/game/cardgame/dice2.JPG" alt="Game dice" loading="lazy" />
       </div>
+    </section>
+
+    <section>
+      <h3>Illustrations</h3>
+      <div class="grid full">
+        <img src="img/gd/ai1.png" alt="Illustration" loading="lazy" />
+      </div>
+      <div class="grid four" style="margin-top: 0.75rem;">
+        <img src="img/game/mbcards/stop.jpg" alt="Illustrated card: stop" loading="lazy" style="border-radius: 20px;" />
+        <img src="img/game/mbcards/go.jpg" alt="Illustrated card: go" loading="lazy" style="border-radius: 20px;" />
+        <img src="img/game/mbcards/100miles.jpg" alt="Illustrated card: 100 miles" loading="lazy" style="border-radius: 20px;" />
+        <img src="img/game/mbcards/accident.jpg" alt="Illustrated card: accident" loading="lazy" style="border-radius: 20px;" />
+        <img src="img/game/mbcards/repair.jpg" alt="Illustrated card: repair" loading="lazy" style="border-radius: 20px;" />
+        <img src="img/game/mbcards/puncture.jpg" alt="Illustrated card: puncture" loading="lazy" style="border-radius: 20px;" />
+      </div>
+    </section>
+
+    <section>
+      <h3>Virtual Toilet</h3>
+      <div class="grid full">
+        <img src="img/3d/toilet.png" alt="Virtual Toilet model" loading="lazy" />
+      </div>
+    </section>
+
+    <section>
+      <h3>Glass</h3>
+      <div class="grid four">
+        <img src="img/sculpture/glass7.JPG" alt="Glass sculpture" loading="lazy" />
+        <img src="img/sculpture/glass1.JPG" alt="Glass sculpture" loading="lazy" />
+        <img src="img/sculpture/glass2.JPG" alt="Glass sculpture" loading="lazy" />
+        <img src="img/sculpture/glass3.jpg" alt="Glass sculpture" loading="lazy" />
+        <img src="img/sculpture/glass4.JPG" alt="Glass sculpture" loading="lazy" />
+        <img src="img/sculpture/glass5.JPG" alt="Glass sculpture" loading="lazy" />
+        <img src="img/sculpture/glass6.JPG" alt="Glass sculpture" loading="lazy" />
+        <img src="img/sculpture/glass13.JPG" alt="Glass sculpture" loading="lazy" />
+        <img src="img/sculpture/glass16.JPG" alt="Glass sculpture" loading="lazy" />
+        <img src="img/sculpture/glass11.JPG" alt="Glass sculpture" loading="lazy" />
+        <img src="img/sculpture/glass12.JPG" alt="Glass sculpture" loading="lazy" />
+        <img src="img/sculpture/glass17.JPG" alt="Glass sculpture" loading="lazy" />
+      </div>
+    </section>
+
+    <section>
+      <h3>butt</h3>
+      <div class="grid four">
+        <img src="img/3d/3d3.JPG" alt="3D sculpture" loading="lazy" />
+        <img src="img/3d/3d10.JPG" alt="3D sculpture" loading="lazy" />
+        <img src="img/3d/3d14.JPG" alt="3D sculpture" loading="lazy" />
+        <img src="img/3d/3d6.JPG" alt="3D sculpture" loading="lazy" />
+        <img src="img/3d/3d8.jpg" alt="3D sculpture" loading="lazy" />
+        <img src="img/3d/3d7.jpg" alt="3D sculpture" loading="lazy" />
+      </div>
+    </section>
+
+    <section>
+      <h3>3d</h3>
+      <div class="grid four">
+        <img src="img/3d/3d11.JPG" alt="3D work" loading="lazy" />
+        <img src="img/3d/3d12.JPG" alt="3D work" loading="lazy" />
+        <img src="img/3d/3d1.JPG" alt="3D work" loading="lazy" />
+        <img src="img/3d/3d2.JPG" alt="3D work" loading="lazy" />
+      </div>
+    </section>
+  </main>
+
+  <div id="back">
+    <div class="category_btn" onclick="history.back()">
+      <h4 class="block-display">Go Back</h4>
     </div>
-
-
-
-    <p>
-      <a target="_blank">Illustrations</a>
-    </p>
-    <div class="row full">
-      <img src="img/gd/ai1.png" />
-    </div>
-
-    <div class="row four">
-      <img src="img/game/mbcards/stop.jpg" style="border-radius: 20px;" />
-      <img src="img/game/mbcards/go.jpg" style="border-radius: 20px;" />
-      <img src="img/game/mbcards/100miles.jpg" style="border-radius: 20px;" />
-      <img src="img/game/mbcards/accident.jpg" style="border-radius: 20px;" />
-      <img src="img/game/mbcards/repair.jpg" style="border-radius: 20px;" />
-      <img src="img/game/mbcards/puncture.jpg" style="border-radius: 20px;" />
-    </div>
-
-
-
-    <p>Virtual Toilet</p>
-    <div class="row full">
-      <img src="img/3d/toilet.png" style="display: flex; align-self: center" />
-    </div>
-
-
-
-    <p>Glass</p>
-    <!--<img src="img/sculpture/glass.JPG" /> -->
-    <div class="row four">
-      <img src="img/sculpture/glass7.JPG" />
-      <img src="img/sculpture/glass1.JPG" />
-      <img src="img/sculpture/glass2.JPG" />
-      <img src="img/sculpture/glass3.jpg" />
-      <img src="img/sculpture/glass4.JPG" />
-      <img src="img/sculpture/glass5.JPG" />
-      <img src="img/sculpture/glass6.JPG" />
-      <img src="img/sculpture/glass13.JPG" />
-
-      <img src="img/sculpture/glass16.JPG" />
-      <img src="img/sculpture/glass11.JPG" />
-      <img src="img/sculpture/glass12.JPG" />
-
-      <img src="img/sculpture/glass17.JPG" />
-      <!-- <img src="img/sculpture/glass19.jpg" />
-        <img src="img/sculpture/glass9.JPG" /> -->
-    </div>
-
-
-
-    <p>butt</p>
-    <div class="row four">
-      <img src="img/3d/3d3.JPG" />
-      <!-- <img src="img/3d/3d5.JPG" /> -->
-
-      <img src="img/3d/3d10.JPG" />
-
-      <img src="img/3d/3d14.JPG" />
-
-      <img src="img/3d/3d6.JPG" />
-      <img src="img/3d/3d8.jpg" />
-      <img src="img/3d/3d7.jpg" />
-    </div>
-
-
-
-    <p>3d</p>
-    <!--<img src="img/3d/glass.JPG" /> -->
-    <div class="row four">
-      <img src="img/3d/3d11.JPG" />
-      <img src="img/3d/3d12.JPG" />
-
-      <img src="img/3d/3d1.JPG" />
-      <img src="img/3d/3d2.JPG" />
-    </div>
-
-
-    <!-- <div class="row two">
-      <p >pixel</p>
-      <img src="" style="margin: auto;" />
-      <img src="" />
-      <img src="" />
-      <img src="" />
-      <img src="" style="margin: auto;" />
-
-    </div> -->
-
-    <!-- <div class="row two">
-      <p >Landscape Box</p>
-      <img src="img/sculpture/Lanscape Box.jpg" />
-    </div> -->
-
-    <!-- <div class="row two">
-      <p >A Day</p>
-      <img src="img/gd/Morning.JPG" width="100%" height="100%" alt="" />
-      <img src="img/gd/Cooking.jpg" width="100%" height="100%" alt="" />
-      <img src="img/gd/Nap.jpg" width="100%" height="100%" alt="" />
-      <img src="img/gd/Night.JPG" width="100%" height="100%" alt="" />
-    </div> -->
-    <!-- <div class="row two">
-      <p >Breakfast</p>
-      <img src="img/IMG_1452.jpg" width="100%" height="100%" alt="" />
-      <img src="img/IMG_1453.jpg" width="100%" height="100%" alt="" />
-      <img src="img/IMG_1454.jpg" width="100%" height="100%" alt="" />
-      <img src="img/IMG_1455.jpg" width="100%" height="100%" alt="" />
-      <img src="img/IMG_1456.jpg" width="100%" height="100%" alt="" />
-      <img src="img/IMG_1457.jpg" width="100%" height="100%" alt="" />
-    </div> -->
   </div>
 
+  <footer class="footer">
+    <p>© Xiaoxuan Han 2027 All Rights Reserved.</p>
+  </footer>
 
-<script src="js/video-format.js"></script>
+  <script src="js/video-format.js"></script>
 </body>
 
 </html>

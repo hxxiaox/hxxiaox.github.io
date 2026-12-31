@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Art &amp; Tech · Xiaoxuan's Website</title>
+  <meta name="description" content="Art and technical art projects by Xiaoxuan Han: Maya rigging tools, IK/FK automation, stretchy spine spline IK, shaders and interactive sketches, with learning notes.">
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+  <nav id="navbar"></nav>
+  <script>
+    fetch("nav.html")
+      .then((res) => res.text())
+      .then((html) => (document.getElementById("navbar").innerHTML = html))
+      .catch((err) => console.error("Navigation load failed:", err));
+  </script>
+
+  <header id="header"></header>
+  <script>
+    fetch("header.html")
+      .then((res) => res.text())
+      .then((html) => (document.getElementById("header").innerHTML = html))
+      .catch((err) => console.error("Header load failed:", err));
+  </script>
+
+  <section class="margin-l margin-r">
+    <h2>Art &amp; Tech</h2>
+    <p>rigging tools(Maya), shader,  interactive sketches. And some learning notes.</p>
+    <div id="section-buttons" class="i3"></div>
+    <div id="projects-container"></div>
+    <script src="js/video-format.js"></script>
+    <script src="js/projects.js"></script>
+    <script>renderProjects({ category: "Art & Tech", notesLink: true });</script>
+  </section>
+
+  <div id="back">
+    <div class="category_btn" onclick="history.back()">
+      <h4 class="block-display">Go Back</h4>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© Xiaoxuan Han 2027 All Rights Reserved.</p>
+  </footer>
+
+</body>
+
+</html>

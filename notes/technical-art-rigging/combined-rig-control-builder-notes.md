@@ -18,7 +18,7 @@ Using **`Combined Rig Control Builder.py`** along with the 3 standalone builders
 
 The UI combines 3 individual builders into 3 tabs — **`ARM`**, **`LEG`**, and **`SPINE`** — with a **`Build Arm + Leg + Spine`** button for one-step execution. Each tab holds its specific settings, allowing controls to be built separately or all at once.
 
-Related: [Maya Arm IK-FK Automation - Notes](/notes/technical-art-rigging/maya-arm-ik-fk-automation-notes/) · [Maya Stretchy Spine Spline IK - Notes](/notes/technical-art-rigging/maya-stretchy-spine-spline-ik-notes/)
+Standalone builders: [Maya Arm IK-FK Automation - Notes](/notes/technical-art-rigging/maya-arm-ik-fk-automation-notes/) · [Maya Stretchy Spine Spline IK - Notes](/notes/technical-art-rigging/maya-stretchy-spine-spline-ik-notes/)
 
 ## Walkthrough
 

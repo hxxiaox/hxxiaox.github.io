@@ -1,4 +1,52 @@
 {
+  "Tech Art": [
+    {
+      "title": "Combined Rig Control Builder",
+      "date": "2026 December",
+      "tools": "Maya | Python",
+      "role": "Technical Artist (rigging tool)",
+      "cover": "notes/assets/technical-art-rigging/combined-rig-builder-arm-tab.png",
+      "hover": "notes/assets/technical-art-rigging/combined-rig-builder-leg-tab.png",
+      "link": "Projects/CombinedRig.html",
+      "description": "A Maya tool that builds bilateral arm/leg IK-FK rigs and a stretchy spline-IK spine from bind joints in one click, with reverse-foot controls, stretch volume compensation and a walkthrough video.",
+      "featured": true
+    },
+    {
+      "title": "Maya Arm IK-FK Automation",
+      "date": "2026 December",
+      "tools": "Maya | Python",
+      "role": "Technical Artist (rigging tool)",
+      "cover": "notes/assets/technical-art-rigging/arm-rig-builder-standalone-window.png",
+      "link": "notes/technical-art-rigging/maya-arm-ik-fk-automation-notes/",
+      "description": "Automates arm IK/FK chain setup in Maya: duplicates bind joints into IK and FK chains, creates controls and the fk2ik switch, with stretchy IK and wrist orientation options.",
+      "featured": false,
+      "hidden": true
+    },
+    {
+      "title": "Maya Stretchy Spine Spline IK",
+      "date": "2026 December",
+      "tools": "Maya | Python",
+      "role": "Technical Artist (rigging tool)",
+      "cover": "notes/assets/technical-art-rigging/combined-rig-builder-spine-tab-top.png",
+      "hover": "notes/assets/technical-art-rigging/spine-rig-builder-standalone-window-top.png",
+      "link": "notes/technical-art-rigging/maya-stretchy-spine-spline-ik-notes/",
+      "description": "Builds a stretchy spline-IK spine with hip/thorax controls, twist distribution and automatic volume compensation, customizable from 3 to 6 spine joints.",
+      "featured": false,
+      "hidden": true
+    },
+    {
+      "title": "2D Water Shader",
+      "date": "2026",
+      "tools": "Unity | Shader",
+      "role": "Technical Artist",
+      "cover": "notes/assets/shader-and-vfx/img-6287.jpg",
+      "hover": "vid/PeteyGameplay.mp4",
+      "hoverType": "video",
+      "link": "Projects/WaterShader.html",
+      "description": "A stylized 2D water shader with notes on the setup and parameters.",
+      "featured": true
+    }
+  ],
   "Digital Games": [
     {
       "title": "Recycool",
@@ -121,7 +169,8 @@
       "role": "Solo Project",
       "cover": "img/stressed/stressed.png",
       "hover": "img/stressed/stressed2.png",
-      "link": "/p.html"
+      "link": "Projects/Stressed.html",
+      "description": "A small interactive HTML/CSS/JavaScript sketch: a hand-coded face built from divs and keyframe animation that reacts when you hover over it."
     }
   ],
   "3D Animations": [
@@ -157,7 +206,7 @@
       "hoverType": "video",
       "link": "Projects/Forest.html",
       "description": "In a mythical forest, a shimmering bubble embodies the delicate balance of ecosystems, swirling with vibrant life. As its turbulence grows, reflecting the forest’s essence, it eventually bursts, releasing a cascade of light that ignites a surreal transformation. This animation uses visual effects to explore themes of nature's fragility and the profound impact of environmental change.",
-      "featured": true
+      "featured": false
     }
   ],
   "Physical Games": [

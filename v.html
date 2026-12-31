@@ -47,12 +47,6 @@
         </div>
 
         <div class="category_btn">
-          <a href="#" data-video="img/game/vfx/forest.mp4">
-            <p class="block-display">Forest Illusion
-            </p>
-          </a>
-        </div>
-        <div class="category_btn">
           <a href="#" data-video="vid/Alien Game Demo.mp4">
             <p class="block-display">Alien (game intro)</p>
           </a>
@@ -127,7 +121,7 @@
                         // h3.textContent = category;
                         // section.appendChild(h3);
 
-                        projects.forEach((p, idx) => {
+                        projects.filter(p => p.featured && !p.hidden).forEach((p, idx) => {
 
                             const a = document.createElement("a");
                             a.href = p.link || "#";

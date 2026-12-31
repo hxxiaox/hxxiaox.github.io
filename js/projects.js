@@ -2,6 +2,7 @@
 // Data lives in projects.json; homepage entries have "featured": true.
 function renderProjects(options) {
   const featuredOnly = !!(options && options.featuredOnly);
+  const onlyCategory = options && options.category;
   fetch("projects.json")
     .then((res) => res.json())
     .then((data) => {
@@ -9,19 +10,38 @@ function renderProjects(options) {
       const container = document.getElementById("projects-container");
       btnContainer.innerHTML = "";
       container.innerHTML = "";
-      for (const category in data) {
-        const projects = data[category].filter((p) => !featuredOnly || p.featured);
+      // "Art & Tech" merges Tech Art (first) + Interactive Sketches.
+      const merged = {};
+      for (const key in data) {
+        if (key === "Tech Art" || key === "Interactive Sketches") {
+          merged["Art & Tech"] = (merged["Art & Tech"] || []).concat(data[key]);
+        } else {
+          merged[key] = data[key];
+        }
+      }
+      // Ensure Tech Art projects come before sketches regardless of JSON order.
+      if (data["Tech Art"] && data["Interactive Sketches"]) {
+        merged["Art & Tech"] = data["Tech Art"].concat(data["Interactive Sketches"]);
+      }
+      const order = ["Digital Games", "Art & Tech", "Physical Games", "3D Animations"];
+      const categories = Object.keys(merged).sort((a, b) => {
+        const ia = order.indexOf(a), ib = order.indexOf(b);
+        return (ia === -1 ? order.length : ia) - (ib === -1 ? order.length : ib);
+      });
+      for (const category of categories) {
+        if (onlyCategory && category !== onlyCategory) continue;
+        const projects = merged[category].filter((p) => !p.hidden && (!featuredOnly || p.featured));
         if (!projects.length) continue;
         const btn = document.createElement("a");
         btn.className = "category_btn";
-        btn.href = "#" + category.replace(/\s+/g, "");
+        btn.href = "#" + category.replace(/[^a-zA-Z0-9]/g, "");
         const btnTitle = document.createElement("h3");
         btnTitle.className = "p2 block-display";
         btnTitle.textContent = category;
         btn.appendChild(btnTitle);
         btnContainer.appendChild(btn);
         const section = document.createElement("section");
-        section.id = category.replace(/\s+/g, "");
+        section.id = category.replace(/[^a-zA-Z0-9]/g, "");
         const h2 = document.createElement("h2");
         h2.textContent = category;
         section.appendChild(h2);
@@ -77,6 +97,12 @@ function renderProjects(options) {
           a.appendChild(itemDiv);
           section.appendChild(a);
         });
+        if (category === "Art & Tech" && options && options.notesLink) {
+          const notesLink = document.createElement("p");
+          notesLink.className = "link-underline";
+          notesLink.innerHTML = '<a href="/notes/">Learning Notes →</a> — rigging, Maya Python, shader & VFX notes';
+          section.appendChild(notesLink);
+        }
         container.appendChild(section);
       }
     })

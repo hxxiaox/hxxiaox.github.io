@@ -1,0 +1,91 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stressed.html</title>
+  <meta name="description" content="Stressed.html, an interactive HTML/CSS/JavaScript sketch by Xiaoxuan Han.">
+  <link href="../style.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+  <div id="navbar"></div>
+  <script>
+    fetch('../nav.html')
+      .then(res => res.text())
+      .then(html => document.getElementById('navbar').innerHTML = html)
+      .catch(err => console.error('Navigation load failed:', err));
+  </script>
+
+  <div id="header"></div>
+  <script>
+    fetch('../header.html')
+      .then(res => res.text())
+      .then(html => document.getElementById('header').innerHTML = html)
+      .catch(err => console.error('Header load failed:', err));
+  </script>
+
+  <div class="margin-all">
+    <section id="project-info"></section>
+    <script>
+      const container = document.getElementById("project-info");
+      fetch("/projects.json")
+        .then(res => res.json())
+        .then(data => {
+          let project = null;
+          for (const category in data) {
+            project = data[category].find(p => p.title === "Stressed.html");
+            if (project) break;
+          }
+          if (!project) { container.innerHTML = "<p>Project not found.</p>"; return; }
+          const h2 = document.createElement("h2");
+          h2.textContent = project.title;
+          container.appendChild(h2);
+          container.appendChild(document.createElement("br"));
+          if (project.description) {
+            container.appendChild(document.createElement("br"));
+            const p = document.createElement("p");
+            p.className = "p";
+            p.textContent = project.description;
+            container.appendChild(p);
+            container.appendChild(document.createElement("br"));
+          }
+          ["role", "date", "tools"].forEach(key => {
+            if (project[key]) {
+              container.appendChild(document.createElement("br"));
+              const p = document.createElement("p");
+              p.className = "p";
+              p.textContent = project[key];
+              container.appendChild(p);
+            }
+          });
+          container.appendChild(document.createElement("br"));
+        })
+        .catch(err => { console.error("Load failed:", err); container.innerHTML = "<p>Error loading project.</p>"; });
+    </script>
+
+    <section class="dash-divide">
+      <div class="row two">
+        <img src="../img/stressed/stressed.png" alt="Stressed sketch still" />
+        <img src="../img/stressed/stressed2.png" alt="Stressed sketch hover state" />
+      </div>
+    </section>
+
+    <section class="p5-content dash-divide">
+      <p class="p">Try it — hover over the face</p><br><br>
+      <iframe class="iframe" src="../stressed.html" title="Stressed.html interactive sketch"></iframe>
+      <p class="p p5-title link-underline">
+        <a href="../stressed.html" target="_blank">Open full page →</a>
+      </p>
+    </section>
+  </div>
+
+  <div id="back">
+    <div class="category_btn" onclick="history.back()">
+      <h4 class="block-display">Go Back</h4>
+    </div>
+  </div>
+</body>
+
+</html>

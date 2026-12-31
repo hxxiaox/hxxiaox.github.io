@@ -504,10 +504,10 @@ img.icon {
 
 /* Explore styles */
 #explore {
-  text-align: right;
-  padding-right: 60px;
+  margin-top: 2rem;
+  text-align: center;
   background-size: 20%;
-  margin: 20px 0;
+ 
 }
 
 /* M styles */

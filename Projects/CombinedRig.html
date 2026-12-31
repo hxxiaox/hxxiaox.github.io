@@ -1,0 +1,110 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Combined Rig Control Builder</title>
+  <meta name="description" content="A Maya rigging tool that builds bilateral arm/leg IK-FK rigs and a stretchy spline-IK spine from bind joints in one click.">
+  <link href="../style.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+  <div id="navbar"></div>
+  <script>
+    fetch('../nav.html')
+      .then(res => res.text())
+      .then(html => document.getElementById('navbar').innerHTML = html)
+      .catch(err => console.error('Navigation load failed:', err));
+  </script>
+
+  <div id="header"></div>
+  <script>
+    fetch('../header.html')
+      .then(res => res.text())
+      .then(html => document.getElementById('header').innerHTML = html)
+      .catch(err => console.error('Header load failed:', err));
+  </script>
+
+  <div class="margin-all">
+    <section id="project-info"></section>
+    <script>
+      const container = document.getElementById("project-info");
+      fetch("/projects.json")
+        .then(res => res.json())
+        .then(data => {
+          let project = null;
+          for (const category in data) {
+            project = data[category].find(p => p.title === "Combined Rig Control Builder");
+            if (project) break;
+          }
+          if (!project) { container.innerHTML = "<p>Project not found.</p>"; return; }
+          const h2 = document.createElement("h2");
+          h2.textContent = project.title;
+          container.appendChild(h2);
+          container.appendChild(document.createElement("br"));
+          if (project.description) {
+            container.appendChild(document.createElement("br"));
+            const p = document.createElement("p");
+            p.className = "p";
+            p.textContent = project.description;
+            container.appendChild(p);
+            container.appendChild(document.createElement("br"));
+          }
+          ["role", "date", "tools"].forEach(key => {
+            if (project[key]) {
+              container.appendChild(document.createElement("br"));
+              const p = document.createElement("p");
+              p.className = "p";
+              p.textContent = project[key];
+              container.appendChild(p);
+            }
+          });
+          container.appendChild(document.createElement("br"));
+        })
+        .catch(err => { console.error("Load failed:", err); container.innerHTML = "<p>Error loading project.</p>"; });
+    </script>
+
+    <section class="video-container dash-divide">
+      <video class="video-player" controls preload="metadata" src="../notes/assets/technical-art-rigging/combined-rig-control-builder-walkthrough.mp4"></video>
+      <p class="p">Walkthrough recording of the Combined Rig Control Builder running in Maya.</p>
+    </section>
+
+    <section class="dash-divide">
+      <div class="row two">
+        <img src="../notes/assets/technical-art-rigging/combined-rig-builder-arm-tab.png" alt="Combined builder ARM tab" />
+        <img src="../notes/assets/technical-art-rigging/combined-rig-builder-leg-tab.png" alt="Combined builder LEG tab" />
+        <img src="../notes/assets/technical-art-rigging/combined-rig-builder-spine-tab-top.png" alt="Combined builder SPINE tab" />
+        <img src="../notes/assets/technical-art-rigging/spine-rig-builder-standalone-window-top.png" alt="Spine standalone builder window" />
+      </div>
+    </section>
+
+    <section class="p5-content dash-divide">
+      <h3 class="p">Process &amp; Notes</h3>
+      <p class="p">
+        The UI combines three standalone builders into ARM, LEG and SPINE tabs under a pinned
+        Build Arm + Leg + Spine button. Build All preflights every system, then builds spine, arm and leg
+        in one undo chunk: bilateral IK/FK arms, IK/FK legs with a reverse foot
+        (heelPeel, toeTap, toeTip, toeTwist), and a stretchy spline-IK spine with twist distribution
+        and automatic volume compensation.
+      </p>
+      <p class="p link-underline">
+        <a href="/notes/technical-art-rigging/combined-rig-control-builder-notes/">Full build notes →</a>
+      </p>
+      <p class="p link-underline">
+        Standalone builders:
+        <a href="/notes/technical-art-rigging/maya-arm-ik-fk-automation-notes/">Maya Arm IK-FK Automation</a> ·
+        <a href="/notes/technical-art-rigging/maya-stretchy-spine-spline-ik-notes/">Maya Stretchy Spine Spline IK</a>
+      </p>
+    </section>
+  </div>
+
+  <div id="back">
+    <div class="category_btn" onclick="history.back()">
+      <h4 class="block-display">Go Back</h4>
+    </div>
+  </div>
+  <script src="../js/video-format.js"></script>
+</body>
+
+</html>
