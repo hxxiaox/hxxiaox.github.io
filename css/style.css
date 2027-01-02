@@ -93,7 +93,7 @@ a:hover {
   --fontp: Avenir, Noto Sans, "Myriad Pro", sans-serif, serif;
   --fontp2: Optima, "ZCOOL XiaoWei", Verdana, sans-serif;
   --fontm: "Maven Pro", Avenir, Noto Sans, sans-serif;
-  --dark: #265400ec;
+  --dark: #5a8f1f;
   --green: yellowgreen;
   --pink: lightpink;
   --cream: cornsilk;
@@ -844,7 +844,7 @@ body {
     letter-spacing: .18em;
     text-transform: uppercase;
     font-size: .8rem;
-    color: #5a8f1f;
+    color: var(--dark);
     font-weight: 700
 }
 
@@ -872,7 +872,7 @@ body {
 
 .meta {
     line-height: 1.7;
-    color: #5a8f1f
+    color: var(--dark)
 }
 
 .cta {
