@@ -9,13 +9,6 @@
 </head>
 
 <body>
-    <div class="cursor me"></div>
-    <script>
-      const cursor = document.querySelector(".cursor.me");
-      document.addEventListener("mousemove", (e) => {
-        cursor.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
-      });
-    </script>
     <div id="header"></div>
     <script>fetch('/includes/header.html').then(r => r.text()).then(h => document.getElementById('header').innerHTML = h)</script>
     <main class="wrap">
@@ -86,6 +79,32 @@
     <footer class="footer">
         <p>© Xiaoxuan Han 2027 All Rights Reserved.</p>
     </footer>
+    <canvas id="click-fireworks" style="position:fixed;inset:0;pointer-events:none;z-index:9998"></canvas>
+    <script>
+      const fw = document.getElementById("click-fireworks"), fx = fw.getContext("2d");
+      let sparks = [];
+      function fwResize(){ fw.width = innerWidth; fw.height = innerHeight; }
+      fwResize(); addEventListener("resize", fwResize);
+      const fwCols = ["#92e66e","#ffc561","lightpink","#6ee0e6","thistle","yellowgreen"];
+      addEventListener("click", (e) => {
+                for (let i=0;i<48;i++){
+          const a = Math.random()*Math.PI*2, s = 1.2+Math.random()*0.6;
+          sparks.push({x:e.clientX,y:e.clientY,vx:Math.cos(a)*s*2.2,vy:Math.sin(a)*s*2.2,life:28+Math.random()*14,max:42,c:fwCols[Math.floor(Math.random()*fwCols.length)]});
+        }
+      });
+      (function fwLoop(){
+        fx.clearRect(0,0,fw.width,fw.height);
+        sparks = sparks.filter(p=>p.life>0);
+        for (const p of sparks){
+          p.x+=p.vx; p.y+=p.vy; p.vy+=0.05; p.vx*=0.98; p.vy*=0.98; p.life--;
+          fx.globalAlpha = Math.max(p.life/p.max,0);
+          fx.fillStyle = p.c;
+          fx.beginPath(); fx.arc(p.x,p.y,2.2,0,Math.PI*2); fx.fill();
+        }
+        fx.globalAlpha = 1;
+        requestAnimationFrame(fwLoop);
+      })();
+    </script>
 </body>
 
 </html>
