@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Garden: Flowers & Fireworks </title>
-  <link href="../style.css" rel="stylesheet" type="text/css">
+  <link href="/css/style.css" rel="stylesheet" type="text/css">
   <style>
     body {
       overflow-y: hidden;
@@ -32,7 +32,7 @@
   <div id="navbar"></div>
   <script>
     // 动态加载公共导航栏
-    fetch('../nav.html')
+    fetch('/includes/nav.html')
       .then(res => res.text())
       .then(html => document.getElementById('navbar').innerHTML = html)
       .catch(err => console.error('Navigation load failed:', err));
@@ -44,7 +44,7 @@
 
       <script>
         // 动态加载公共导航栏
-        fetch('../header.html')
+        fetch('/includes/header.html')
           .then(res => res.text())
           .then(html => document.getElementById('header').innerHTML = html)
           .catch(err => console.error('Header load failed:', err));
@@ -58,7 +58,7 @@
         <script>
           const container = document.getElementById("project-info");
 
-          fetch("/projects.json")
+          fetch("/data/projects.json")
             .then(res => res.json())
             .then(data => {
               let project = null;
@@ -79,17 +79,14 @@
               h2.textContent = project.title;
               container.appendChild(h2);
 
-              container.appendChild(document.createElement("br"));
 
 
               // 动态描述（如果 JSON 里有）
               if (project.description) {
-                container.appendChild(document.createElement("br"));
                 const p = document.createElement("p");
                 p.className = "p";
                 p.textContent = project.description;
                 container.appendChild(p);
-                container.appendChild(document.createElement("br"));
               }
 
               const fields = [
@@ -102,14 +99,12 @@
 
               fields.forEach(({ key }) => {
                 if (project[key]) {
-                  container.appendChild(document.createElement("br"));
                   const p = document.createElement("p");
                   p.className = "p";
                   p.innerHTML = ` ${project[key]}`;
                   container.appendChild(p);
                 }
               });
-              container.appendChild(document.createElement("br"));
 
             })
             .catch(err => {
@@ -128,7 +123,7 @@
 
 
       <section class="p5-content dash-divide">
-        <p class="p">Fireworks</p><br><br>
+        <p class="p">Fireworks</p>
         <iframe class="iframe" src="../p5/garden3_2/index.html"></iframe>
         <p class="p p5-title">
           <a href="https://editor.p5js.org/xiaoxuan_h/full/HfZsrJGX2" target="_blank">Open in p5.js →</a>
@@ -170,7 +165,7 @@
       <!-- 🎞️ Video -->
       <section class="video-container dash-divide" style="margin-bottom: 2rem;">
         <video class="video-player" autoplay loop controls>
-          <source src="../vid/Fireworks Garden.mp4" type="video/mp4">
+          <source src="../vid/fireworks-garden.mp4" type="video/mp4">
           Your browser does not support the video tag.
         </video>
       </section>
@@ -181,11 +176,11 @@
         <p class="p">
           The Garden: Flowers & Fireworks project began with the idea of creating an interactive space where users could
           engage with nature in a digital format.
-          <br> Inspired by a <a href="https://editor.p5js.org/Omnis/full/_q9ZmS76s">flower pattern generator </a>, I
+           Inspired by a <a href="https://editor.p5js.org/Omnis/full/_q9ZmS76s">flower pattern generator </a>, I
           expanded the concept to generate fireworks as an interactive element.
           Using p5.js, I designed a system that allows users to plant customizable virtual flowers or fireworks thorugh
           mouse clicks.
-          The project explores themes of interaction beauty, and celebration. <br>
+          The project explores themes of interaction beauty, and celebration. 
           Through iterative design and user feedback, I refined the interactivity and visual aesthetics to include a
           customizable UI controls and four seasonal themes.
         </p>
@@ -193,7 +188,7 @@
 
       <!-- 🌼 Older versions embeds -->
       <section class="p5-content">
-        <h3 class="p">Previous Versions</h3><br><br>
+        <h3 class="p">Previous Versions</h3>
         <p class="p">Firework1.0</p>
         <iframe class="iframe" src="https://editor.p5js.org/xiaoxuan_h/full/HfZsrJGX2" ></iframe>
         <p class="p p5-title">

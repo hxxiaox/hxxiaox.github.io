@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>cabbage</title>
-  <link href="style.css" rel="stylesheet" type="text/css" />
+  <link href="/css/style.css" rel="stylesheet" type="text/css" />
   <div class="cursor cabbage"></div>
   <script>
     document.addEventListener("mousemove", (e) => {
@@ -22,7 +22,7 @@
   <div id="navbar"></div>
   <script>
     // 动态加载公共导航栏
-    fetch("../nav.html")
+    fetch("/includes/nav.html")
       .then((res) => res.text())
       .then((html) => (document.getElementById("navbar").innerHTML = html))
       .catch((err) => console.error("Navigation load failed:", err));
@@ -33,7 +33,7 @@
   <div id="header"></div>
   <script>
     // 动态加载公共导航栏
-    fetch("../header.html")
+    fetch("/includes/header.html")
       .then((res) => res.text())
       .then((html) => (document.getElementById("header").innerHTML = html))
       .catch((err) => console.error("Header load failed:", err));
@@ -60,7 +60,7 @@
 
   <!-- p5.js Iframes Section -->
 
-  <a href="../Projects/garden.html">
+  <a href="../projects/garden.html">
     <div class="p p5-content link-underline">
       <h3>Garden: Flowers & Fireworks</h3>
     </div>
@@ -80,7 +80,7 @@
 
   <div class="video-container">
     <video class="video-player" controls>
-      <source src="vid/Alien Game Demo.mp4" type="video/mp4" />
+      <source src="vid/alien-game-demo.mp4" type="video/mp4" />
       Your browser does not support the video tag.
     </video>
   </div>

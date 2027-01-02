@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Moving Pumpkin</title>
-  <link href="style.css" rel="stylesheet" type="text/css">
+  <link href="/css/style.css" rel="stylesheet" type="text/css">
 </head>
 
 <body style=" background-color:wheat;">
@@ -16,11 +16,11 @@
       cursor.style.top = e.clientY + "px";
     });
   </script>
-  <script src="2.js"></script>
+  <script src="/js/video-list.js"></script>
   <div id="navbar"></div>
   <script>
     // 动态加载公共导航栏
-    fetch('../nav.html')
+    fetch('/includes/nav.html')
       .then(res => res.text())
       .then(html => document.getElementById('navbar').innerHTML = html)
       .catch(err => console.error('Navigation load failed:', err));
@@ -29,7 +29,7 @@
   <div id="header"></div>
   <script>
     // 动态加载公共导航栏
-    fetch('../header.html')
+    fetch('/includes/header.html')
       .then(res => res.text())
       .then(html => document.getElementById('header').innerHTML = html)
       .catch(err => console.error('Header load failed:', err));
@@ -41,13 +41,13 @@
 
       <div class="video-grid">
         <div class="category_btn selected">
-          <a href="#" data-video="vid/Light Ocean 720p.mp4">
+          <a href="#" data-video="vid/light-ocean-720p.mp4">
             <p class="block-display">Light Ocean</p>
           </a>
         </div>
 
         <div class="category_btn">
-          <a href="#" data-video="vid/Alien Game Demo.mp4">
+          <a href="#" data-video="vid/alien-game-demo.mp4">
             <p class="block-display">Alien (game intro)</p>
           </a>
         </div>
@@ -62,7 +62,7 @@
       </div>
       <video class="video-player" controls>
 
-        <source src="vid/Light Ocean 720p.mp4" type="video/mp4">
+        <source src="vid/light-ocean-720p.mp4" type="video/mp4">
         Your browser does not support the video tag.
       </video>
     </section>
@@ -73,7 +73,7 @@
             // 你想要显示的分类名称（随意改）
             const targetCategories = ["3D Animations"];
 
-            fetch("projects.json")
+            fetch("/data/projects.json")
                 .then(res => res.json())
                 .then(data => {
 
@@ -225,13 +225,13 @@
       <h3>Videos</h3>
       <div class="video-grid">
         <div class="category_btn">
-          <a href="#" data-video="vid/Modern Witches Tutorial.mp4" alt="https://youtu.be/6i4ACh4Wh2M">
+          <a href="#" data-video="vid/modern-witches-tutorial.mp4" alt="https://youtu.be/6i4ACh4Wh2M">
             <p class="block-display">Modern Witch Tutorial</p>
           </a>
         </div>
 
         <div class="category_btn">
-          <a href="#" data-video="vid/Breakfast Stop Motion.mp4" alt="https://vimeo.com/807080487">
+          <a href="#" data-video="vid/breakfast-stop-motion.mp4" alt="https://vimeo.com/807080487">
             <p class="block-display">Breakfast(Stop Motion)</p>
           </a>
         </div>
@@ -244,12 +244,12 @@
           </a>
         </div>
         <!-- <div class="category_btn">
-          <a href="#" data-video="vid/Home, Nap, Escape.mov">
+          <a href="#" data-video="vid/home-nap-escape.mov">
             <p class="block-display">Home, Nap, Escape</p>
           </a>
         </div> -->
         <!-- <div class="category_btn">
-        <a href="#" data-video="vid/sounds like homework.mov">
+        <a href="#" data-video="vid/sounds-like-homework.mov">
           <p class="block-display">Sounds Like Homework</p>
         </a>
       </div> -->

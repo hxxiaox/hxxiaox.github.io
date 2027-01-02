@@ -6,13 +6,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Art &amp; Tech · Xiaoxuan's Website</title>
   <meta name="description" content="Art and technical art projects by Xiaoxuan Han: Maya rigging tools, IK/FK automation, stretchy spine spline IK, shaders and interactive sketches, with learning notes.">
-  <link href="style.css" rel="stylesheet" type="text/css" />
+  <link href="/css/style.css" rel="stylesheet" type="text/css" />
 </head>
 
 <body>
   <nav id="navbar"></nav>
   <script>
-    fetch("nav.html")
+    fetch("/includes/nav.html")
       .then((res) => res.text())
       .then((html) => (document.getElementById("navbar").innerHTML = html))
       .catch((err) => console.error("Navigation load failed:", err));
@@ -20,7 +20,7 @@
 
   <header id="header"></header>
   <script>
-    fetch("header.html")
+    fetch("/includes/header.html")
       .then((res) => res.text())
       .then((html) => (document.getElementById("header").innerHTML = html))
       .catch((err) => console.error("Header load failed:", err));

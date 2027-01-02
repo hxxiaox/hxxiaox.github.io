@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Go!Groundshel</title>
-  <link href="../style.css" rel="stylesheet" type="text/css">
+  <link href="/css/style.css" rel="stylesheet" type="text/css">
   <style>
     body {
       overflow-y: hidden;
@@ -32,7 +32,7 @@
   <div id="navbar"></div>
   <script>
     // 动态加载公共导航栏
-    fetch('../nav.html')
+    fetch('/includes/nav.html')
       .then(res => res.text())
       .then(html => document.getElementById('navbar').innerHTML = html)
       .catch(err => console.error('Navigation load failed:', err));
@@ -44,16 +44,16 @@
 
       <script>
         // 动态加载公共导航栏
-        fetch('../header.html')
+        fetch('/includes/header.html')
           .then(res => res.text())
           .then(html => document.getElementById('header').innerHTML = html)
           .catch(err => console.error('Header load failed:', err));
       </script>
     </section>
-<br>
+
   
     <!-- 🌸 3. Project Header -->
-    <div class=" margin-al">
+    <div class="margin-all">
       <section>
 
         <section id="project-info"></section>
@@ -61,7 +61,7 @@
         <script>
           const container = document.getElementById("project-info");
 
-          fetch("/projects.json")
+          fetch("/data/projects.json")
             .then(res => res.json())
             .then(data => {
               let project = null;
@@ -82,8 +82,6 @@
               h2.textContent = project.title;
               container.appendChild(h2);
 
-              container.appendChild(document.createElement("br"));
-              container.appendChild(document.createElement("br"));
 
               // 动态描述（如果 JSON 里有）
               if (project.description) {
@@ -91,7 +89,6 @@
                 p.className = "p";
                 p.textContent = project.description;
                 container.appendChild(p);
-                container.appendChild(document.createElement("br"));
               }
 
               const fields = [
@@ -104,14 +101,12 @@
 
               fields.forEach(({ key }) => {
                 if (project[key]) {
-                  container.appendChild(document.createElement("br"));
                   const p = document.createElement("p");
                   p.className = "p";
                   p.innerHTML = ` ${project[key]}`;
                   container.appendChild(p);
                 }
               });
-              container.appendChild(document.createElement("br"));
 
 
 
@@ -176,7 +171,7 @@
 
       <!-- ✏️ 6. Process & Concept -->
 
-      <h3 class="p">Process & Concept</h3><br><br>
+      <h3 class="p">Process & Concept</h3>
 
 
 

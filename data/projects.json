@@ -7,42 +7,20 @@
       "role": "Technical Artist (rigging tool)",
       "cover": "notes/assets/technical-art-rigging/combined-rig-builder-arm-tab.png",
       "hover": "notes/assets/technical-art-rigging/combined-rig-builder-leg-tab.png",
-      "link": "Projects/CombinedRig.html",
+      "link": "projects/combined-rig.html",
       "description": "A Maya tool that builds bilateral arm/leg IK-FK rigs and a stretchy spline-IK spine from bind joints in one click, with reverse-foot controls, stretch volume compensation and a walkthrough video.",
-      "featured": true
+      "featured": false
     },
-    {
-      "title": "Maya Arm IK-FK Automation",
-      "date": "2026 December",
-      "tools": "Maya | Python",
-      "role": "Technical Artist (rigging tool)",
-      "cover": "notes/assets/technical-art-rigging/arm-rig-builder-standalone-window.png",
-      "link": "notes/technical-art-rigging/maya-arm-ik-fk-automation-notes/",
-      "description": "Automates arm IK/FK chain setup in Maya: duplicates bind joints into IK and FK chains, creates controls and the fk2ik switch, with stretchy IK and wrist orientation options.",
-      "featured": false,
-      "hidden": true
-    },
-    {
-      "title": "Maya Stretchy Spine Spline IK",
-      "date": "2026 December",
-      "tools": "Maya | Python",
-      "role": "Technical Artist (rigging tool)",
-      "cover": "notes/assets/technical-art-rigging/combined-rig-builder-spine-tab-top.png",
-      "hover": "notes/assets/technical-art-rigging/spine-rig-builder-standalone-window-top.png",
-      "link": "notes/technical-art-rigging/maya-stretchy-spine-spline-ik-notes/",
-      "description": "Builds a stretchy spline-IK spine with hip/thorax controls, twist distribution and automatic volume compensation, customizable from 3 to 6 spine joints.",
-      "featured": false,
-      "hidden": true
-    },
+   
     {
       "title": "2D Water Shader",
       "date": "2026",
       "tools": "Unity | Shader",
       "role": "Technical Artist",
       "cover": "notes/assets/shader-and-vfx/img-6287.jpg",
-      "hover": "vid/PeteyGameplay.mp4",
+      "hover": "vid/petey-gameplay.mp4",
       "hoverType": "video",
-      "link": "Projects/WaterShader.html",
+      "link": "projects/water-shader.html",
       "description": "A stylized 2D water shader with notes on the setup and parameters.",
       "featured": true
     }
@@ -55,7 +33,7 @@
       "role": "Technical Artist",
       "cover": "img/game/trash/Recycool_OneSheet.png",
       "hover": "img/game/trash/Recycool2.png",
-      "link": "Projects/Recycool.html",
+      "link": "projects/recycool.html",
       "pixel": true,
       "description": "Recycool is a serious game designed to teach kids (and adults) how to recycle (coolly). This game lets players perform trick shots with trash as they learn the proper way to recycle according to Salt Lake City guidelines.",
       "featured": true
@@ -67,7 +45,7 @@
       "role": "Technical Artist",
       "cover": "img/game/petey/Petey_and_the_Police_Onesheet.png",
       "hover": "img/game/petey/Petey & Police.png",
-      "link": "Projects/Petey.html",
+      "link": "projects/petey.html",
       "pixel": true,
       "description": "Petey and the Police is a retro mobile game based on Granny and the Gators, one of the first pinball / arcade hybrids created in the early 1980s. ",
       "featured": true
@@ -79,7 +57,7 @@
       "role": "Game Artist (environment, UI & implementation)",
       "cover": "img/game/groundshel/IMG_4735.jpg",
       "hover": "img/game/groundshel/minimap1.png",
-      "link": "Projects/Groundshel.html",
+      "link": "projects/groundshel.html",
       "description": "Go Groundshel! is a puzzle adventure game. In this project I am responsible for designing and creating the updated game environment, user interface, and implementing the art assets into the Unity engine. The game features a cute charming art style and engaging gameplay mechanics that challenge players to navigate through various levels while solving puzzles and overcoming obstacles.",
       "featured": true
     },
@@ -90,7 +68,7 @@
       "role": "Game Design, all art & animation",
       "cover": "img/game/et/et-cover.png",
       "hover": "img/game/et/gg.gif",
-      "link": "Projects/Alien.html",
+      "link": "projects/alien.html",
       "pixel": true,
       "description": "Human? Alien? Vegetables! is an interactive sci-fi game about the displacement of the human body and its environment. The character is abducted by aliens and taken aboard their UFO for experimental purposes. Ultimately, the game challenges players to consider the true nature of humanity and identity.",
       "featured": true
@@ -102,9 +80,9 @@
       "role": "Solo Project",
       "cover": "img/game/unity/unity1.jpg",
       "hover": "img/game/unity/unity3.jpeg",
-      "link": "Projects/Alley.html",
+      "link": "projects/alley.html",
       "description": "The Alley is a first-person exploration game where players navigate through a mysterious alley filled with surreal and dreamlike environments. It transports players into a whimsical realm filled with various scenes that highlight a unique sense of playfulness.  A hidden doorway leads into a world where everyday objects reveal their enchanting nature — a fish tank becomes a portal, a disco ball hovers, and mystical creatures dance. This magical space celebrates fantasy. ",
-      "featured": true
+      "featured": false
     },
     {
       "title": "Deadline",
@@ -113,7 +91,7 @@
       "role": "Solo Project",
       "cover": "img/game/ddl/screenshot1.png",
       "hover": "img/game/ddl/screenshot1.png",
-      "link": "/DeadLine.html"
+      "link": "/archive/deadline.html"
     },
     {
       "title": "Sheepcity",
@@ -121,9 +99,9 @@
       "tools": "Unity",
       "role": "Solo Project",
       "cover": "img/game/unity/sheepcity.png",
-      "hover": "/SheepCity/sheepcity.mp4",
+      "hover": "/games/sheep-city/sheepcity.mp4",
       "hoverType": "video",
-      "link": "Projects/Sheepcity.html"
+      "link": "projects/sheepcity.html"
     }
   ],
   "Interactive Sketches": [
@@ -135,7 +113,7 @@
       "cover": "img/garden/Firework.png",
       "hover": "img/garden/flowers-drawing.mp4",
       "hoverType": "video",
-      "link": "Projects/garden.html",
+      "link": "projects/garden.html",
       "description": "An interactive digital garden where users can plant flowers or create fireworksby clicking . Created using P5.js, creating a visual experience that celebrates creativity and nature.",
       "featured": true
     },
@@ -146,7 +124,7 @@
       "role": "Solo Project",
       "cover": "img/3d/toilet.png",
       "hover": "img/3d/toilet.gif",
-      "link": "Projects/Toilet.html",
+      "link": "projects/toilet.html",
       "description": "An interactive digital art piece where users can interact with a toilet model using their body movements detected by PoseNet. Created using P5.js and PoseNet, this project explores the intersection of technology, humor, and everyday objects.",
       "featured": true
     },
@@ -158,7 +136,7 @@
       "cover": "img/noface/mirror5.png",
       "hover": "vid/mirror1.mp4",
       "hoverType": "video",
-      "link": "Projects/Mirror.html",
+      "link": "projects/mirror.html",
       "description": "An interactive digital art project allowing audiences to view their reflections creatively. Created using P5.js and PoseNet, this project explores identity and self-perception.",
       "featured": true
     },
@@ -169,7 +147,7 @@
       "role": "Solo Project",
       "cover": "img/stressed/stressed.png",
       "hover": "img/stressed/stressed2.png",
-      "link": "Projects/Stressed.html",
+      "link": "projects/stressed.html",
       "description": "A small interactive HTML/CSS/JavaScript sketch: a hand-coded face built from divs and keyframe animation that reacts when you hover over it."
     }
   ],
@@ -180,9 +158,9 @@
       "tools": "3D Animation | Unreal Engine | Motion Capture",
       "role": "Solo Project, Motion Capture Actor",
       "description": "This animation aims to illustrate the sensation and feeling of being at the state between dreaming and waking. The blue represents the liberated mind dancing through open space; the orange is the physical body that needs rest and safety. Animations are motion captured and acted by myself; background music is also composed by me.",
-      "cover": "img/lightOcean/lightOcean8.JPEG",
-      "hover": "img/lightOcean/lightOcean10.PNG",
-      "link": "Projects/light_ocean.html",
+      "cover": "img/light-ocean/lightOcean8.JPEG",
+      "hover": "img/light-ocean/lightOcean10.PNG",
+      "link": "projects/light-ocean.html",
       "featured": true
     },
     {
@@ -192,7 +170,7 @@
       "role": "Solo Project",
       "cover": "img/sleep/sleep1.png",
       "hover": "img/sleep/sleep2.png",
-      "link": "Projects/Sleep.html",
+      "link": "projects/sleep.html",
       "description": "This animation explores the journey of the protagonist who feels trapped in the physical and emotional boundaries of their room/ home/comfort zone. The dim light in this small space reflects their sense of isolation and the routine nature of their life. At night, when the protagonist falls asleep, their soul escapes their body, revealing a realm of alternate possibilities. They experience surreal moments of floating and falling, feelings like losing control, and giving the sensation of nightmares. In the end, they land in an open space outside the door with furniture inverted, where they find peace as flowers bloom around. ",
       "featured": true
     },
@@ -204,7 +182,7 @@
       "cover": "img/game/vfx/forest.jpg",
       "hover": "img/game/vfx/forest.mp4",
       "hoverType": "video",
-      "link": "Projects/Forest.html",
+      "link": "projects/forest.html",
       "description": "In a mythical forest, a shimmering bubble embodies the delicate balance of ecosystems, swirling with vibrant life. As its turbulence grows, reflecting the forest’s essence, it eventually bursts, releasing a cascade of light that ignites a surreal transformation. This animation uses visual effects to explore themes of nature's fragility and the profound impact of environmental change.",
       "featured": false
     }
@@ -218,7 +196,7 @@
       "description": "My Happy Healthy Windy Chicago Life is a one-player simulation card game. This game is about life and daily activities, based on my personal experience living in Chicago. The objective of this game is to survive and be healthy and happy. It is a small and seemingly simple goal but can be challenging to achieve, both in-game and in real life. It aims to make players have fun, while also allowing them to reflect on their own life through playing this simulated life experience.",
       "cover": "img/game/cardgame/3.png",
       "hover": "img/game/cardgame/2.png",
-      "link": "Projects/Chicago.html",
+      "link": "projects/chicago.html",
       "featured": true
     },
     {
@@ -228,7 +206,7 @@
       "role": "Game Design, Illustrations, Production, Playtesting",
       "cover": "img/game/vampire/IMG_8377.jpg",
       "hover": "img/game/vampire/10.png",
-      "link": "Projects/Vampire.html",
+      "link": "projects/vampire.html",
       "description": "Fangs is an original strategy board game set in a mysterious mountain town where players compete as vampires striving to grow the most powerful coven. Blending resource management, chance-based actions, and character development, the game invites players to navigate a world filled with humans, socialites, rituals, and supernatural politics. This game combines stylized visual design, tactical decision-making, and a darkly playful atmosphere to create an immersive and competitive tabletop experience.",
       "featured": true
     }

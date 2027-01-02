@@ -1,170 +1,91 @@
 <!doctype html>
-<html>
+<html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>xiaoxuan is 笑萱</title>
-  <link href="style.css" rel="stylesheet" type="text/css">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>xiaoxuan is 笑萱</title>
+    <link href="/css/style.css" rel="stylesheet">
 </head>
 
 <body>
-
-  <section class="">
-    <!-- custom cursor -->
     <div class="cursor me"></div>
     <script>
       const cursor = document.querySelector(".cursor.me");
       document.addEventListener("mousemove", (e) => {
         cursor.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
       });
-
     </script>
-
-    <!-- Header -->
     <div id="header"></div>
-    <script>
-      // 动态加载公共导航栏
-      fetch('../header.html')
-        .then(res => res.text())
-        .then(html => document.getElementById('header').innerHTML = html)
-        .catch(err => console.error('Header load failed:', err));
-    </script>
+    <script>fetch('/includes/header.html').then(r => r.text()).then(h => document.getElementById('header').innerHTML = h)</script>
+    <main class="wrap">
+        <section class="hero">
+            <div>
+                <div class="eyebrow"> Game Artist · Technical Artist </div>
+                <h1><span class="grad">Playful worlds</span><br>crafted with curiosity, wonder, and fun
+                </h1>
+                <p class="lede">Hi, I’m Xiaoxuan, a game and technical artist. I make playful games and interactive
+                    sketches with a little comedy, a lot of curiosity, and a bit of everyday magic. Across games,
+                    animation, and 3D, I turn ordinary things into small experiences that invite people to pause and
+                    play. It is my little alchemy for finding delight in everyday life.</p>
+                <p class="meta" >MEAE student @ University of Utah · BFA, School of the Art Institute of
+                    Chicago</p>
+                <div class="cta">
+                    <div class="category_btn cta-main"><a href="#games">
+                            <h3 class="p2 block-display">See the games ↓</h3>
+                        </a></div>
+                    <div class="category_btn"><a href="cv/Resume.pdf" target="_blank">
+                            <h3 class="p2 block-display">Resume ↗</h3>
+                        </a></div>
+                    <div class="category_btn"><a href="cv/Portfolio.pdf" target="_blank">
+                            <h3 class="p2 block-display">Portfolio PDF ↗</h3>
+                        </a></div>
+                </div>
+            </div>
+            <div class="gallery-container cats">
+                <div class="link-outline galleries g1"><a href="tech-art.html">
+                        <h3 class="p2 block-display">Art &amp; Tech</h3><img class="coverimg"
+                            src="notes/assets/shader-and-vfx/20260901-150453.jpg" alt=""><img class="cov"
+                            src="img/garden/Firework.png" alt="">
+                    </a></div>
+                <div class="link-outline galleries"><a href="games.html">
+                        <h3 class="p2 block-display">Games</h3><img class="coverimg" src="img/game/et/gg.gif"
+                            alt=""><img class="cov" src="img/game/et/gg1.png" alt="">
+                    </a></div>
+                <div class="link-outline galleries g1"><a href="moving-images.html">
+                        <h3 class="p2 block-display">Moving Images</h3><img class="coverimg"
+                            src="img/light-ocean/lightOcean10.PNG" alt=""><img class="cov"
+                            src="img/light-ocean/lightOcean4.JPEG" alt="">
+                    </a></div>
+                <div class="link-outline galleries"><a href="visual-archive.html">
+                        <h3 class="p2 block-display">Visual Archive</h3><img class="coverimg" src="img/3d/wave.jpg"
+                            alt=""><img class="cov" src="img/3d/Witch House.jpg" alt="">
+                    </a></div>
+            </div>
+        </section>
 
+        <section class="featured-section" id="games">
+            <h2 class="text-centre">Featured Projects</h2>
+            <div id="section-buttons" class="i3"></div>
+            <div id="projects-container"></div>
+            <script src="js/video-format.js"></script>
+            <script src="js/projects.js"></script>
+            <script>renderProjects({ featuredOnly: true });</script>
+        </section>
 
-    <div class="margin-l">
-      <!-- Description -->
-
-      <div style="color: yellowgreen">
-        <br>
-        <p>
-          Technical Artist · Game Artist · Visual Designer
-          <br>
-          Current Student @ MEAE · University of Utah; Graduate of BFA · School of the Art Institute of Chicago
-        </p>
-
-      </div>
-
-      <div id="descript">
-        <p>
-          Hi! I am Xiaoxuan, a game/technical artist.
-          I create playful, interactive experiences across games, animation, 3D, etc. My work mixes fun, a bit of
-          comedy, and a lot of curiosity.
-          Through my little alchemy of creation, I wish to build imaginative experiences that encourage people to pause,
-          play, and rediscover a sense of wonder.
-          I hope people to find delight in the ordinary magics in my work that I found from everyday life.
-        </p>
-
-      </div>
-
-
-    </div>
-  </section>
-  <section class="margin-l margin-r">
-    <h2 class="text-centre"> Featured Projects </h2>
-
-    <div id="section-buttons" class="i3 "></div>
-    <div id="projects-container"></div>
-    <script src="js/video-format.js"></script>
-<script src="js/projects.js"></script>
-    <script>renderProjects({ featuredOnly: true });</script>
-
-  </section>
-  <!-- Gallery Section -->
-  <div id="explore">
-    <h3>explore more?</h3>
-  </div>
-  <div class="gallery-container">
-    <div class=" link-outline galleries g1">
-      <a href="tech-art.html">
-        <h3 class="p2 block-display">Art &amp; Tech</h3>
-
-        <img class="coverimg" src="notes/assets/shader-and-vfx/20260901-150453.jpg" alt="">
-        <img class="cov" src="img/garden/Firework.png" alt="">
-
-      </a>
-    </div>
-
-
-    <div class=" link-outline galleries">
-      <a href="games.html">
-        <h3 class="p2 block-display">Games</h3>
-
-        <img class="coverimg" src="img/game/et/gg.gif" alt="">
-        <img class="cov" src="img/game/et/gg1.png" alt="">
-
-      </a>
-    </div>
-
-
-    <div class=" link-outline galleries g1">
-      <a href="v.html">
-        <h3 class="p2 block-display">Moving Images</h3>
-
-        <img class="coverimg" src="img/lightOcean/lightOcean10.PNG" alt="">
-        <img class="cov" src="img/lightOcean/lightOcean4.JPEG" alt="">
-
-      </a>
-    </div>
-
-
-    <div class=" link-outline galleries">
-      <a href="i.html">
-        <h3 class=" p2 block-display">Visual Archive</h3>
-
-        <img class="coverimg" src="img/3d/wave.jpg" alt="">
-        <img class="cov" src="img/3d/Witch House.jpg" alt="">
-
-      </a>
-    </div>
-
-
-  </div>
-
-
-
-
-
-
-
-  <div class="i3" style="background-color: cornsilk; ">
-
-    <h4>Files (PDFs)-></h4>
-
-
-    <!-- Resume -->
-    <p class="link-underline ">
-      <a href="cv/Resume.pdf" target="_blank">Resume 2026&#8599;&nbsp;</a>
-      <a class="link-outline" href="cv/Resume.pdf" download="Xiaoxuan_Han_Resume.pdf">
-        <img class="icon" src="img/pixel/handshake.png" alt="">⬇
-      </a>
-    </p>
-
-    <!-- 中文简历 -->
-    <p class="link-underline">
-      <a href="cv/Resume_CN.pdf" target="_blank">简历 2026&#8599;&nbsp;</a>
-      <a class="link-outline" href="cv/Resume_CN.pdf" download="Xiaoxuan_Han_Resume_CN.pdf">
-        <img class="icon" src="img/pixel/artwork.png" alt="">⬇
-      </a>
-    </p>
-
-    <!--  Portfolio -->
-    <p class="link-underline">
-      <a href="cv/Portfolio.pdf" target="_blank">Graphics Portfolio PDF&#8599;&nbsp;</a>
-      <a class="link-outline" href="cv/Portfolio.pdf" download="Xiaoxuan_Han_Portfolio.pdf">
-        <img class="icon" src="img/pixel/button.png" alt="">⬇
-      </a>
-    </p>
-
-  </div>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <p>© Xiaoxuan Han 2027 All Rights Reserved.</p>
-  </footer>
-
+        <div class="i3" style="background-color: cornsilk; margin-top:2rem">
+            <h4>Files (PDFs)-&gt;</h4>
+            <p class="link-underline"><a href="cv/Resume.pdf" target="_blank">Resume 2026&#8599;&nbsp;</a>
+                <a class="link-outline" href="cv/Resume.pdf" download="Xiaoxuan_Han_Resume.pdf">⬇</a></p>
+            <p class="link-underline"><a href="cv/Resume_CN.pdf" target="_blank">简历 2026&#8599;&nbsp;</a>
+                <a class="link-outline" href="cv/Resume_CN.pdf" download="Xiaoxuan_Han_Resume_CN.pdf">⬇</a></p>
+            <p class="link-underline"><a href="cv/Portfolio.pdf" target="_blank">Graphics Portfolio PDF&#8599;&nbsp;</a>
+                <a class="link-outline" href="cv/Portfolio.pdf" download="Xiaoxuan_Han_Portfolio.pdf">⬇</a></p>
+        </div>
+    </main>
+    <footer class="footer">
+        <p>© Xiaoxuan Han 2027 All Rights Reserved.</p>
+    </footer>
 </body>
 
 </html>

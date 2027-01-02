@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <title>garlic</title>
-  <link href="style.css" rel="stylesheet" type="text/css" />
+  <link href="/css/style.css" rel="stylesheet" type="text/css" />
   <script src="4.js" defer></script>
 
 </head>
@@ -22,7 +22,7 @@
   <div id="navbar"></div>
   <script>
     // 动态加载公共导航栏
-    fetch("../nav.html")
+    fetch("/includes/nav.html")
       .then((res) => res.text())
       .then((html) => (document.getElementById("navbar").innerHTML = html))
       .catch((err) => console.error("Navigation load failed:", err));
@@ -30,7 +30,7 @@
   <!-- Header -->
   <div id="header"></div>
   <script>
-    fetch("../header.html")
+    fetch("/includes/header.html")
       .then(res => res.text())
       .then(html => {
         document.getElementById("header").innerHTML = html;
@@ -59,14 +59,14 @@
   <div id="stressed2"></div>
   <script>
     // 动态加载公共导航栏
-    fetch("../stressed copy.html")
+    fetch("../archive/stressed-copy.html")
       .then((res) => res.text())
       .then((html) => (document.getElementById("stressed2").innerHTML = html))
       .catch((err) => console.error("Navigation load failed:", err));
   </script>
 
 <div>
-  <a href="DeadLine.html">DeadLine Twine Game</a>
+  <a href="archive/deadline.html">DeadLine Twine Game</a>
 </div>
 
 </body>

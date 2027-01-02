@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Forest Bubble | H-XX</title>
-  <link href="../style.css" rel="stylesheet" type="text/css">
+  <link href="/css/style.css" rel="stylesheet" type="text/css">
 
   <style>
     body {
@@ -28,7 +28,7 @@
   <!-- Navigation -->
   <div id="navbar"></div>
   <script>
-    fetch('../nav.html')
+    fetch('/includes/nav.html')
       .then(res => res.text())
       .then(html => document.getElementById('navbar').innerHTML = html)
       .catch(err => console.error('Navigation load failed:', err));
@@ -41,7 +41,7 @@
     <section>
       <div id="header"></div>
       <script>
-        fetch('../header.html')
+        fetch('/includes/header.html')
           .then(res => res.text())
           .then(html => document.getElementById('header').innerHTML = html)
           .catch(err => console.error('Header load failed:', err));
@@ -54,7 +54,7 @@
          <script>
           const container = document.getElementById("project-info");
 
-          fetch("/projects.json")
+          fetch("/data/projects.json")
             .then(res => res.json())
             .then(data => {
               let project = null;
@@ -75,17 +75,14 @@
               h2.textContent = project.title;
               container.appendChild(h2);
 
-              container.appendChild(document.createElement("br"));
 
 
               // 动态描述（如果 JSON 里有）
               if (project.description) {
-                container.appendChild(document.createElement("br"));
                 const p = document.createElement("p");
                 p.className = "p";
                 p.textContent = project.description;
                 container.appendChild(p);
-                container.appendChild(document.createElement("br"));
               }
 
               const fields = [
@@ -98,14 +95,12 @@
 
               fields.forEach(({ key }) => {
                 if (project[key]) {
-                  container.appendChild(document.createElement("br"));
                   const p = document.createElement("p");
                   p.className = "p";
                   p.innerHTML = ` ${project[key]}`;
                   container.appendChild(p);
                 }
               });
-              container.appendChild(document.createElement("br"));
 
             })
             .catch(err => {

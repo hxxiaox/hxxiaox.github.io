@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Light Ocean</title>
-  <link href="../style.css" rel="stylesheet" type="text/css">
+  <link href="/css/style.css" rel="stylesheet" type="text/css">
   <style>
     body {
       overflow-y: hidden;
@@ -31,7 +31,7 @@
   <div id="navbar"></div>
   <script>
     // 动态加载公共导航栏
-    fetch('../nav.html')
+    fetch('/includes/nav.html')
       .then(res => res.text())
       .then(html => document.getElementById('navbar').innerHTML = html)
       .catch(err => console.error('Navigation load failed:', err));
@@ -43,7 +43,7 @@
 
       <script>
         // 动态加载公共导航栏
-        fetch('../header.html')
+        fetch('/includes/header.html')
           .then(res => res.text())
           .then(html => document.getElementById('header').innerHTML = html)
           .catch(err => console.error('Header load failed:', err));
@@ -58,7 +58,7 @@
         <script>
           const container = document.getElementById("project-info");
 
-          fetch("/projects.json")
+          fetch("/data/projects.json")
             .then(res => res.json())
             .then(data => {
               let project = null;
@@ -79,8 +79,6 @@
               h2.textContent = project.title;
               container.appendChild(h2);
 
-              container.appendChild(document.createElement("br"));
-              container.appendChild(document.createElement("br"));
 
               // 动态描述（如果 JSON 里有）
               if (project.description) {
@@ -88,7 +86,6 @@
                 p.className = "p";
                 p.textContent = project.description;
                 container.appendChild(p);
-                container.appendChild(document.createElement("br"));
               }
 
               const fields = [
@@ -101,14 +98,12 @@
 
             fields.forEach(({ key }) => {
               if (project[key]) {
-                container.appendChild(document.createElement("br"));
                 const p = document.createElement("p");
                 p.className = "p";
                 p.innerHTML = ` ${project[key]}`;
                 container.appendChild(p);
               }
             });
-            container.appendChild(document.createElement("br"));
 
 
 
@@ -125,14 +120,14 @@
         <!-- 🎞️ Video -->
         <section class="video-container dash-divide" style="margin-bottom: 2rem;">
           <video class="video-player" autoplay loop controls>
-            <source src="../vid/Light Ocean 720p.mp4" type="video/mp4">
+            <source src="../vid/light-ocean-720p.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
         </section>
 
         <div class="dash-divide">
           <div class="row full">
-            <img src="../img/lightOcean/lightOcean4.JPEG" alt="project image 1" />
+            <img src="../img/light-ocean/lightOcean4.JPEG" alt="project image 1" />
           </div>
         </div>
       </section>
@@ -140,20 +135,20 @@
 
       <section class="dash-divide">
         <div class="row four">
-          <img src="../img/lightOcean/lightOcean2.JPEG" alt="project image 3" />
-          <img src="../img/lightOcean/lightOcean3.JPEG" alt="project image 4" />
-          <img src="../img/lightOcean/lightOcean5.JPEG" alt="project image 5" />
-          <img src="../img/lightOcean/lightOcean8.JPEG" alt="project image 2" />
+          <img src="../img/light-ocean/lightOcean2.JPEG" alt="project image 3" />
+          <img src="../img/light-ocean/lightOcean3.JPEG" alt="project image 4" />
+          <img src="../img/light-ocean/lightOcean5.JPEG" alt="project image 5" />
+          <img src="../img/light-ocean/lightOcean8.JPEG" alt="project image 2" />
 
         </div>
       </section>
       <section class="dash-divide">
         <div class="row two">
 
-          <img src="../img/lightOcean/lightOcean7.JPEG" alt="project image 5" />
-          <img src="../img/lightOcean/lightOcean9.PNG" alt="project image 2" />
-          <img src="../img/lightOcean/lightOcean10.PNG" alt="project image 2" />
-          <img src="../img/lightOcean/lightOcean11.PNG" alt="project image 2" />
+          <img src="../img/light-ocean/lightOcean7.JPEG" alt="project image 5" />
+          <img src="../img/light-ocean/lightOcean9.PNG" alt="project image 2" />
+          <img src="../img/light-ocean/lightOcean10.PNG" alt="project image 2" />
+          <img src="../img/light-ocean/lightOcean11.PNG" alt="project image 2" />
         </div>
       </section>
       <!-- 🌸 Gallery Part 2 + p5 embed -->

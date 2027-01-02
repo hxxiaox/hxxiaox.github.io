@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Visual Archive · Xiaoxuan's Website</title>
   <meta name="description" content="Visual archive by Xiaoxuan Han: 3D work, lamps, glass, card games and illustrations.">
-  <link href="style.css" rel="stylesheet" type="text/css" />
+  <link href="/css/style.css" rel="stylesheet" type="text/css" />
   <style>
     .archive { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem 3rem; }
     .archive h2.page-title { display: block; text-align: center; margin: 1.5rem 0 0.5rem; }
@@ -37,7 +37,7 @@
 
   <div id="navbar"></div>
   <script>
-    fetch("nav.html")
+    fetch("/includes/nav.html")
       .then((res) => res.text())
       .then((html) => (document.getElementById("navbar").innerHTML = html))
       .catch((err) => console.error("Navigation load failed:", err));
@@ -45,7 +45,7 @@
 
   <div id="header"></div>
   <script>
-    fetch("header.html")
+    fetch("/includes/header.html")
       .then((res) => res.text())
       .then((html) => (document.getElementById("header").innerHTML = html))
       .catch((err) => console.error("Header load failed:", err));
@@ -105,7 +105,7 @@
     <section>
       <h3>Illustrations</h3>
       <div class="grid full">
-        <img src="img/gd/ai1.png" alt="Illustration" loading="lazy" />
+        <img src="img/illustrations/ai1.png" alt="Illustration" loading="lazy" />
       </div>
       <div class="grid four" style="margin-top: 0.75rem;">
         <img src="img/game/mbcards/stop.jpg" alt="Illustrated card: stop" loading="lazy" style="border-radius: 20px;" />

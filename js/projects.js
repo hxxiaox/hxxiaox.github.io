@@ -1,9 +1,9 @@
 // Shared project renderer: index.html shows featured only, projects.html shows all.
-// Data lives in projects.json; homepage entries have "featured": true.
+// Data lives in /data/projects.json; homepage entries have "featured": true.
 function renderProjects(options) {
   const featuredOnly = !!(options && options.featuredOnly);
   const onlyCategory = options && options.category;
-  fetch("projects.json")
+  fetch("/data/projects.json")
     .then((res) => res.json())
     .then((data) => {
       const btnContainer = document.getElementById("section-buttons");
@@ -23,7 +23,7 @@ function renderProjects(options) {
       if (data["Tech Art"] && data["Interactive Sketches"]) {
         merged["Art & Tech"] = data["Tech Art"].concat(data["Interactive Sketches"]);
       }
-      const order = ["Digital Games", "Art & Tech", "Physical Games", "3D Animations"];
+      const order = ["Digital Games", "Art & Tech", "3D Animations", "Physical Games"];
       const categories = Object.keys(merged).sort((a, b) => {
         const ia = order.indexOf(a), ib = order.indexOf(b);
         return (ia === -1 ? order.length : ia) - (ib === -1 ? order.length : ib);
@@ -60,7 +60,7 @@ function renderProjects(options) {
             hoverNode.className = "image-secondary";
             const video = document.createElement("video");
             video.autoplay = video.loop = video.muted = video.playsInline = true;
-            video.style.cssText = "width:100%;height:100%;object-fit:cover";
+            video.cssText = "width:100%;height:100%;object-fit:cover";
             const source = document.createElement("source");
             source.src = window.pickVideoSrc ? window.pickVideoSrc(p.hover) : p.hover;
             video.appendChild(source);
@@ -70,7 +70,7 @@ function renderProjects(options) {
             hoverNode.className = "image-secondary";
             hoverNode.src = p.hover;
             hoverNode.alt = (p.title || "") + " hover";
-            hoverNode.style.cssText = "width:100%;max-height:500px;object-fit:cover";
+            hoverNode.cssText = "width:100%;max-height:500px;object-fit:cover";
           }
           if (p.pixel) {
             coverImg.classList.add("pixel");

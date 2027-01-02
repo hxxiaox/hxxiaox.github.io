@@ -4,13 +4,13 @@
 <head>
   <meta charset="UTF-8" />
   <title>Projects</title>
-  <link href="style.css" rel="stylesheet" type="text/css" />
+  <link href="/css/style.css" rel="stylesheet" type="text/css" />
 </head>
 
 <body>
   <nav id="navbar"></nav>
   <script>
-    fetch("nav.html")
+    fetch("/includes/nav.html")
       .then((res) => res.text())
       .then((html) => (document.getElementById("navbar").innerHTML = html))
       .catch((err) => console.error("Navigation load failed:", err));
@@ -18,7 +18,7 @@
 
   <header id="header"></header>
   <script>
-    fetch("header.html")
+    fetch("/includes/header.html")
       .then((res) => res.text())
       .then((html) => (document.getElementById("header").innerHTML = html))
       .catch((err) => console.error("Header load failed:", err));

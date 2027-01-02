@@ -6,13 +6,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Combined Rig Control Builder</title>
   <meta name="description" content="A Maya rigging tool that builds bilateral arm/leg IK-FK rigs and a stretchy spline-IK spine from bind joints in one click.">
-  <link href="../style.css" rel="stylesheet" type="text/css">
+  <link href="/css/style.css" rel="stylesheet" type="text/css">
 </head>
 
 <body>
   <div id="navbar"></div>
   <script>
-    fetch('../nav.html')
+    fetch('/includes/nav.html')
       .then(res => res.text())
       .then(html => document.getElementById('navbar').innerHTML = html)
       .catch(err => console.error('Navigation load failed:', err));
@@ -20,7 +20,7 @@
 
   <div id="header"></div>
   <script>
-    fetch('../header.html')
+    fetch('/includes/header.html')
       .then(res => res.text())
       .then(html => document.getElementById('header').innerHTML = html)
       .catch(err => console.error('Header load failed:', err));
@@ -30,7 +30,7 @@
     <section id="project-info"></section>
     <script>
       const container = document.getElementById("project-info");
-      fetch("/projects.json")
+      fetch("/data/projects.json")
         .then(res => res.json())
         .then(data => {
           let project = null;
@@ -42,25 +42,20 @@
           const h2 = document.createElement("h2");
           h2.textContent = project.title;
           container.appendChild(h2);
-          container.appendChild(document.createElement("br"));
           if (project.description) {
-            container.appendChild(document.createElement("br"));
             const p = document.createElement("p");
             p.className = "p";
             p.textContent = project.description;
             container.appendChild(p);
-            container.appendChild(document.createElement("br"));
           }
           ["role", "date", "tools"].forEach(key => {
             if (project[key]) {
-              container.appendChild(document.createElement("br"));
               const p = document.createElement("p");
               p.className = "p";
               p.textContent = project[key];
               container.appendChild(p);
             }
           });
-          container.appendChild(document.createElement("br"));
         })
         .catch(err => { console.error("Load failed:", err); container.innerHTML = "<p>Error loading project.</p>"; });
     </script>

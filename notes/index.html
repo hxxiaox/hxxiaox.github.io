@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link href="../style.css" rel="stylesheet">
+  <link href="/css/style.css" rel="stylesheet">
   <title>Notes</title>
 </head>
 
@@ -13,12 +13,12 @@
   <div id="header"></div>
 
   <script>
-    fetch("../nav.html")
+    fetch("/includes/nav.html")
       .then(response => response.text())
       .then(html => document.getElementById("navbar").innerHTML = html)
       .catch(error => console.error("Navigation load failed:", error));
 
-    fetch("../header.html")
+    fetch("/includes/header.html")
       .then(response => response.text())
       .then(html => document.getElementById("header").innerHTML = html)
       .catch(error => console.error("Header load failed:", error));
